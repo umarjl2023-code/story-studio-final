@@ -67,8 +67,8 @@ function frame(ep, t) {
     drawScene(A, a, t); drawScene(B, b, t); wipe(X); const ty = tr.type || 'whip', e = E.ioC(k), v = Math.sin(k * Math.PI);
     if (ty === 'whip' || ty === 'whipL') { const s = ty === 'whip' ? -1 : 1; smear(X, A.cv, [s * e * 1180, 210 * v], [0, 0]); smear(X, B.cv, [s * (e - 1) * 1180, 210 * v], [0, 0]); }
     else if (ty === 'up' || ty === 'down') { const s = ty === 'up' ? -1 : 1; smear(X, A.cv, [0, 0], [s * e * 1500, 260 * v]); smear(X, B.cv, [0, 0], [s * (e - 1) * 1500, 260 * v]); }
-    else if (ty === 'zoom') { smear(X, A.cv, [0, 0], [0, 0], 1 - E.io(clamp(k * 1.7)), 1 + e * 1.5, 1 + e * 1.9); smear(X, B.cv, [0, 0], [0, 0], E.io(clamp(k * 1.7 - .7)), .55 + e * .45 - .06 * v, .55 + e * .45); }
-    else if (ty === 'out') { smear(X, A.cv, [0, 0], [0, 0], 1 - E.io(clamp(k * 1.7)), 1 - e * .5, 1 - e * .6); smear(X, B.cv, [0, 0], [0, 0], E.io(clamp(k * 1.7 - .7)), 1 + (1 - e) * .9, 1 + (1 - e) * 1.1); }
+    else if (ty === 'zoom') { smear(X, A.cv, [0, 0], [0, 0], 1 - E.io(clamp(k * 1.6 - .2)), 1 + e * 1.5, 1 + e * 1.9); smear(X, B.cv, [0, 0], [0, 0], E.io(clamp(k * 1.6 - .3)), .55 + e * .45 - .06 * v, .55 + e * .45); }
+    else if (ty === 'out') { smear(X, A.cv, [0, 0], [0, 0], 1 - E.io(clamp(k * 1.6 - .2)), 1 - e * .5, 1 - e * .6); smear(X, B.cv, [0, 0], [0, 0], E.io(clamp(k * 1.6 - .3)), 1 + (1 - e) * .9, 1 + (1 - e) * 1.1); }
     else { smear(X, A.cv, [0, 0], [0, 0], 1 - k); smear(X, B.cv, [0, 0], [0, 0], k); }
     src = X; }
   bloom(src.cv, m.bloom ?? 1); OUT.x.drawImage(src.cv, 0, 0);
