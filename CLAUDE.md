@@ -86,6 +86,7 @@ Namens-Etikett + Farbe erscheinen automatisch über dem Untertitel.
 - **2D-Canvas** (Standard, schnell): Strichmännchen in gezeichneten Kulissen, Randlicht, leuchtende Augen. Vorlage `vorlagen/2d/`.
 - **3D Low-Poly** (Three.js): echte Kamerafahrten, Licht, Nebel, Partikel. Vorlage `vorlagen/3d/`. Rendert langsamer (≈ 10 s pro Videosekunde).
 - **Gemischt**: pro Szene 2D oder 3D – z. B. 2D-Handy-Nahaufnahme, dann 3D-Totale. 2D-Overlays (Karten, Zahlen, Blitz) gehen auch über 3D.
+- **Motion-Stil** (Erklärvideos, z. B. Serie „One money problem a day" auf Englisch): eigene schnelle Engine ohne Browser, siehe `engine/motion/ANLEITUNG.md`.
 Farbstimmung pro Episode variieren (Notlicht rot, Mond blau, Neon grün, Sonnenaufgang …). Neue Stilwünsche gern als wiederverwendbare Bausteine anlegen.
 
 **Regeln**:

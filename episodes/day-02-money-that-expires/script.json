@@ -1,0 +1,116 @@
+{
+ "title": "What if your money expired in 30 days?",
+ "series": "One money problem a day",
+ "day": 2,
+ "voice": {
+  "backend": "elevenlabs",
+  "voice": "Jessica",
+  "voice_id": "cgSgspJ2msm6clMCkdW9",
+  "model": "eleven_v4",
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.05,
+  "tail": 0.12
+ },
+ "fact_source": "Woergl (Tirol), Notgeld ab 31. Juli 1932 mit monatlicher Klebemarke von 1 % des Nennwerts, 1933 nach Einschreiten der Oesterreichischen Nationalbank beendet. https://mises.org/mises-daily/free-money-miracle ; https://coinsweekly.com/?p=60168 ; https://base.socioeco.org/docs/doc-278_en.pdf",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "What if every dollar you own... *expired* in 30 days?",
+   "pause": 0.24
+  },
+  {
+   "id": "h2",
+   "text": "Sounds insane. But a real town *tried* it.",
+   "pause": 0.28
+  },
+  {
+   "id": "s1",
+   "text": "Day two of solving one money problem a day.",
+   "pause": 0.24
+  },
+  {
+   "id": "a1",
+   "text": "It's 1932. A small town in Austria prints its *own* money. With a catch.",
+   "pause": 0.24
+  },
+  {
+   "id": "a2",
+   "text": "Every month, each bill needs a new *stamp.* No stamp, no good. And *YOU* pay for the stamp.",
+   "pause": 0.26
+  },
+  {
+   "id": "a3",
+   "text": "So nobody lets it sit around. They use it. *Fast.*",
+   "pause": 0.28
+  },
+  {
+   "id": "a4",
+   "text": "About a year later, the central bank shuts it *down.*",
+   "pause": 0.4
+  },
+  {
+   "id": "t1",
+   "text": "But here's the thing. *YOUR* money expires too. Just quietly.",
+   "pause": 0.36
+  },
+  {
+   "id": "t2",
+   "text": "Quick test. Where did your last *$500*|500 go?",
+   "pause": 1.05
+  },
+  {
+   "id": "t3",
+   "text": "*Exactly.* That money expired.",
+   "pause": 0.34
+  },
+  {
+   "id": "f0",
+   "text": "So try this. On payday, pretend you've got 24 hours, and every dollar needs a *job.*",
+   "pause": 0.3
+  },
+  {
+   "id": "f1",
+   "text": "Job one: *survive.* Rent, food, phone.",
+   "pause": 0.24
+  },
+  {
+   "id": "f2",
+   "text": "Job two: *protect.* That's your emergency money.",
+   "pause": 0.24
+  },
+  {
+   "id": "f3",
+   "text": "Job three: *grow.* Pay off debt, invest, learn a skill.",
+   "pause": 0.24
+  },
+  {
+   "id": "f4",
+   "text": "Job four: *fun.* Yes, fun gets a job too.",
+   "pause": 0.34
+  },
+  {
+   "id": "p1",
+   "text": "A dollar with a job works for *you.* A dollar without one... just *leaves.*",
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "text": "*Screenshot* this for payday.",
+   "pause": 0.45
+  },
+  {
+   "id": "c2",
+   "text": "Tomorrow: the *$9.99*|9_99 trap. You think you know what your subscriptions cost. You don't.",
+   "pause": 0.28
+  },
+  {
+   "id": "c3",
+   "text": "*Follow* before this one expires.",
+   "pause": 0.3
+  },
+  {
+   "id": "c4",
+   "text": "And ask yourself..."
+  }
+ ]
+}

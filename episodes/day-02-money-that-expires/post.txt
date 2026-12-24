@@ -1,0 +1,20 @@
+TIKTOK
+Beschreibung: Day 2: in 1932, a real town gave its money an expiry date ⏳ Yours expires too. Give every dollar a job.
+Voice: elevenlabs.io
+Hashtags: #moneytips #moneymindset #history #personalfinance #fyp
+Fester Kommentar: Where did your last $500 go? First thing that comes to mind 👇 (Tomorrow: the $9.99 trap)
+Cover: cover.jpg hochladen (geht das nicht: Bild bei 0:02 (EXPIRED-Stempel) wählen)
+Schalter: „KI-generierte Inhalte" einschalten (KI-Stimme)
+
+YOUTUBE SHORTS
+Titel: What if your money expired in 30 days? (Day 2) | elevenlabs.io
+Beschreibung: A small town in Austria really did this in 1932. Here is the trick you can steal for your next payday. Where did your last $500 go? #moneytips #history #shorts
+Source: Wörgl, Austria, 1932/33.
+Voice: elevenlabs.io
+
+WANN POSTEN (Europe/Berlin)
+TikTok: So., 27.12.2026, 19:00   YouTube: So., 27.12.2026, 19:00   (19 Uhr Berlin = 13 Uhr New York, 18 Uhr London)
+Nächste Folge: 24 Stunden später, gleiche Uhrzeit
+
+GEWOLLTE REAKTION (Test, siehe erkenntnisse.md): Screenshot („Screenshot this")
+HINWEIS STIMME: Mit ElevenLabs-Gratisplan erzeugt. Deshalb steht „elevenlabs.io" im Titel/Text, und das Video darf so nicht zum Geldverdienen genutzt werden.

@@ -1,0 +1,121 @@
+{
+ "title": "Why you're broke 5 days before payday",
+ "series": "One money problem a day",
+ "day": 1,
+ "voice": {
+  "backend": "elevenlabs",
+  "voice": "Jessica",
+  "voice_id": "cgSgspJ2msm6clMCkdW9",
+  "model": "eleven_v4",
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.05,
+  "tail": 0.1
+ },
+ "fact_source": "Pagel & Vardardottir, The Liquid Hand-to-Mouth (14 Feb 2016, S. 13): Am Zahltag geben die einkommensschwaechsten Haushalte 80 % mehr aus als an einem Durchschnittstag, die reichsten 25 % mehr (Kontodaten aus Island). https://red-files-public.s3.amazonaws.com/meetpapers/2016/paper_789.pdf",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "Same job. Same *paycheck.*",
+   "pause": 0.18,
+   "in": 0.24
+  },
+  {
+   "id": "h2",
+   "text": "But five days before payday, he's *broke...* and she's *not.*",
+   "pause": 0.22
+  },
+  {
+   "id": "h3",
+   "text": "And no, she didn't quit *coffee.*",
+   "pause": 0.3
+  },
+  {
+   "id": "s1",
+   "text": "Day one of solving one money problem a day.",
+   "pause": 0.24
+  },
+  {
+   "id": "a1",
+   "text": "So what happened? On payday, your brain thinks you're *rich.*",
+   "pause": 0.26
+  },
+  {
+   "id": "a2",
+   "text": "Researchers checked real bank accounts. On payday, people spend *way* more than on a normal day. Even the *richest* ones.",
+   "pause": 0.3
+  },
+  {
+   "id": "a3",
+   "text": "So week one is sushi. Week two is fine. Week three, you stop checking your balance. And week four... you're praying the card goes through.",
+   "pause": 0.15,
+   "in": 0.3
+  },
+  {
+   "id": "x1",
+   "text": "Please, please, please go through...",
+   "clip": "voice_cache/liam_please.wav",
+   "noCaption": true,
+   "pause": 1.0
+  },
+  {
+   "id": "t1",
+   "text": "The problem isn't how *much* he makes. It's how *FAST* it leaves.",
+   "pause": 0.34,
+   "in": 0.24
+  },
+  {
+   "id": "f0",
+   "text": "So she put a *speed limit* on her paycheck. Takes two minutes.",
+   "pause": 0.28
+  },
+  {
+   "id": "f1",
+   "text": "One. On payday, the *bills* go out first.",
+   "pause": 0.32
+  },
+  {
+   "id": "f2",
+   "text": "Two. Whatever's left, split it in *four.* $800|800 left? That's $200|200 a week.",
+   "pause": 0.36
+  },
+  {
+   "id": "f3",
+   "text": "Three. Move three of those parts to a *second account,* where you don't see them.",
+   "pause": 0.32
+  },
+  {
+   "id": "f4",
+   "text": "Then every *Friday,* send yourself the next one.",
+   "pause": 0.34
+  },
+  {
+   "id": "p1",
+   "text": "Same paycheck. But now you get paid *EVERY* week.",
+   "pause": 0.34
+  },
+  {
+   "id": "p2",
+   "text": "And week four? Still *$200*|200_dollars in it.",
+   "pause": 0.5
+  },
+  {
+   "id": "c1",
+   "text": "*Save* this for your next payday.",
+   "pause": 0.4
+  },
+  {
+   "id": "c2",
+   "text": "Tomorrow: what if your money *expired* in 30 days? A real town tried it.",
+   "pause": 0.3
+  },
+  {
+   "id": "c3",
+   "text": "*Follow,* and your For You page solves one of these every day.",
+   "pause": 0.3
+  },
+  {
+   "id": "c4",
+   "text": "Because next month, it's the..."
+  }
+ ]
+}

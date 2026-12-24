@@ -1,0 +1,115 @@
+{
+ "title": "The $9.99 trap",
+ "series": "One money problem a day",
+ "day": 3,
+ "voice": {
+  "backend": "elevenlabs",
+  "voice": "Jessica",
+  "voice_id": "cgSgspJ2msm6clMCkdW9",
+  "model": "eleven_v4",
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.05,
+  "tail": 0.12
+ },
+ "fact_source": "C+R Research 2022: geschaetzt 86 $, tatsaechlich 219 $ pro Monat fuer Abos (USA). https://gcn.com/most-americans-guess-spend-month-subscriptions/21150/ ; https://www.fox5ny.com/news/many-underestimate-monthly-subscription-costs-133-survey-2022 . Rechnung: 2 x 9,99 x 12 = 239,76 $.",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "You're paying for something *right now* that you *forgot* exists.",
+   "pause": 0.2
+  },
+  {
+   "id": "h2",
+   "text": "And it's *counting* on that.",
+   "pause": 0.32
+  },
+  {
+   "id": "s1",
+   "text": "Day three of solving one money problem a day.",
+   "pause": 0.24
+  },
+  {
+   "id": "g1",
+   "text": "Quick game. Guess what you spend on *subscriptions* every month. Got a number? Lock it in.",
+   "pause": 1.0,
+   "in": 0.26
+  },
+  {
+   "id": "g2",
+   "text": "When researchers asked, the average guess was *$86.*|86 The real number? *$219.*|219",
+   "pause": 0.5,
+   "in": 0.75
+  },
+  {
+   "id": "g3",
+   "text": "That's *$133*|133 a month they didn't know about.",
+   "pause": 0.32
+  },
+  {
+   "id": "a0",
+   "text": "So how do these things *hide?* Three tricks.",
+   "pause": 0.3
+  },
+  {
+   "id": "a1",
+   "text": "One: *$9.99.*|999 It doesn't rob you. It just... *sips.*",
+   "pause": 0.34,
+   "in": 0.3
+  },
+  {
+   "id": "a2",
+   "text": "Two: the *free trial.* It's betting you'll forget.",
+   "pause": 0.34
+  },
+  {
+   "id": "a3",
+   "text": "Three: they all charge you on *different days,* so you never see the total.",
+   "pause": 0.34
+  },
+  {
+   "id": "f0",
+   "text": "Here's how you *find* them. Five minutes.",
+   "pause": 0.3
+  },
+  {
+   "id": "f1",
+   "text": "Open your email and search these three words: *receipt,* *renewal,* *trial.*",
+   "pause": 0.36,
+   "in": 0.24
+  },
+  {
+   "id": "f2",
+   "text": "For every hit, ask: would I sign up for this again *TODAY?*",
+   "pause": 0.34
+  },
+  {
+   "id": "f3",
+   "text": "If not, *cancel.* Now. Not later. Later is how they got you.",
+   "pause": 0.32
+  },
+  {
+   "id": "p1",
+   "text": "Cancel just two, at $9.99|999 each, and that's *$240*|240 a year.",
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "text": "*Comment* how many you found.",
+   "pause": 0.32
+  },
+  {
+   "id": "c2",
+   "text": "Tomorrow: how stores *trick* you the second you walk in.",
+   "pause": 0.28
+  },
+  {
+   "id": "c3",
+   "text": "*Follow.* It's the only subscription that's *free.*",
+   "pause": 0.32
+  },
+  {
+   "id": "c4",
+   "text": "And seriously, go check. Because..."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "title": "How stores make you spend more",
+ "series": "One money problem a day",
+ "day": 4,
+ "voice": {
+  "backend": "elevenlabs",
+  "voice": "Jessica",
+  "voice_id": "cgSgspJ2msm6clMCkdW9",
+  "model": "eleven_v4",
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.05,
+  "tail": 0.12
+ },
+ "fact_source": "Milliman (1982), Using Background Music to Affect the Behavior of Supermarket Shoppers: Umsatz mit langsamer statt schneller Musik 38,2 % hoeher (Feldversuch in einem Supermarkt). https://colab.ws/articles/10.2307/1251706 ; https://www.psychologytoday.com/us/blog/your-musical-self/201412/music-and-the-shopper | Anderson & Simester (2003), Effects of $9 Price Endings on Retail Sales: gleiche Damenkleidung im Katalog fuer 44, 49 und 54 $, bei 49 $ deutlich mehr verkauft. https://www.chicagobooth.edu/review/yours-only-1999 ; https://link.springer.com/article/10.1023/A:1023581927405",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "You walk in for *milk.* You walk out *$63*|63 poorer.",
+   "pause": 0.26,
+   "in": 0.24
+  },
+  {
+   "id": "h2",
+   "text": "That's not an *accident.*",
+   "pause": 0.3
+  },
+  {
+   "id": "s1",
+   "text": "Day four of solving one money problem a day.",
+   "pause": 0.24
+  },
+  {
+   "id": "a1",
+   "text": "First, the *milk.* It's all the way in the *back.* So you walk past everything else.",
+   "pause": 0.34,
+   "in": 0.26
+  },
+  {
+   "id": "a2",
+   "text": "Second, the *music.* In one supermarket experiment, *slow* songs instead of fast ones pushed sales up *38%.*|38",
+   "pause": 0.34,
+   "in": 0.26
+  },
+  {
+   "id": "a3",
+   "text": "*Slower* music, slower feet, fuller *cart.*",
+   "pause": 0.36,
+   "in": 0.24
+  },
+  {
+   "id": "a4",
+   "text": "Third, the *nine.* Researchers sold the *same* clothes at $44,|44 $49,|49 and $54.|54",
+   "pause": 0.34,
+   "in": 0.26
+  },
+  {
+   "id": "a5",
+   "text": "Guess which sold best? Not the cheapest. The *$49.*|49",
+   "pause": 0.3,
+   "in": 0.72
+  },
+  {
+   "id": "a6",
+   "text": "Because a nine whispers: *deal.*",
+   "pause": 0.16,
+   "in": 0.26
+  },
+  {
+   "id": "x1",
+   "text": "Ooh! A deal!",
+   "clip": "voice_cache/liam_deal.wav",
+   "noCaption": true,
+   "pause": 0.34
+  },
+  {
+   "id": "f0",
+   "text": "So here's how you *beat* a store that's built to beat *you.*",
+   "pause": 0.34
+  },
+  {
+   "id": "f1",
+   "text": "One: write a *list.* Not on the list? Not *today.*",
+   "pause": 0.36,
+   "in": 0.26
+  },
+  {
+   "id": "f2",
+   "text": "Two: take a *basket,* not a cart. When your arm hurts, you're *done.*",
+   "pause": 0.36,
+   "in": 0.26
+  },
+  {
+   "id": "f3",
+   "text": "Three: headphones in, *FAST* music on. Now *you* set the speed.",
+   "pause": 0.36,
+   "in": 0.26
+  },
+  {
+   "id": "f4",
+   "text": "Four: see a nine? Round it *up.* $49|49 is $50.|50",
+   "pause": 0.36,
+   "in": 0.26
+  },
+  {
+   "id": "p1",
+   "text": "Milk. And *ONLY* milk.",
+   "pause": 0.44,
+   "in": 0.3
+  },
+  {
+   "id": "c1",
+   "text": "*Send* this to someone who \"just needed one thing.\"",
+   "pause": 0.4
+  },
+  {
+   "id": "c2",
+   "text": "Tomorrow: how to say *no* when your friends want to spend. Without killing the *vibe.*",
+   "pause": 0.32
+  },
+  {
+   "id": "c3",
+   "text": "You came for one video. *Follow,* and leave with the whole series.",
+   "pause": 0.34
+  },
+  {
+   "id": "c4",
+   "text": "Because next time..."
+  }
+ ]
+}

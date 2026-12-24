@@ -36,8 +36,8 @@ Mehrere Figuren mit eigenen Stimmen (Dialog, Durchsage mit Funk-Klang, Telefon) 
 | `erkenntnisse.md` | Was laut Analytics funktioniert (pflegt Claude) |
 | `UPGRADE-REMOTION.md` | Plan für das Remotion-Addon (bessere Übergänge/Bewegungsunschärfe) |
 | `vorlagen/2d`, `vorlagen/3d` | Beispiel-Episoden (nur Skript, Szenen, Sound) |
-| `engine/` | Zeichen-Engine, Kulissen (`sets/`, 2D + 3D), Schrift |
-| `tools/` | `voice.py` (Stimme), `sound.py` (Sound-Mix), `render.cjs` (Bild/Video), `make.py` (alles in einem) |
+| `engine/` | Zeichen-Engine, Kulissen (`sets/`, 2D + 3D), Schrift; `motion/` = Erklärvideo-Stil der Serie „One money problem a day" |
+| `tools/` | `voice.py` (Stimme), `sound.py` (Sound-Mix), `render.cjs` (Bild/Video), `make.py` (alles in einem); Motion-Stil: `motion_voice.py`, `motion_sound.py`, `motion.cjs` |
 | `episodes/` | deine Videos |
 
 Tipps: Einmal mit Ton anhören, bevor du postest. Bei KI-Stimme auf TikTok „KI-generierte Inhalte" aktivieren.

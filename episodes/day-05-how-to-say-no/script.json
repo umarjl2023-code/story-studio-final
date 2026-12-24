@@ -1,0 +1,113 @@
+{
+ "title": "How to say no when your friends want to spend",
+ "series": "One money problem a day",
+ "day": 5,
+ "voice": {
+  "backend": "elevenlabs",
+  "voice": "Jessica",
+  "voice_id": "cgSgspJ2msm6clMCkdW9",
+  "model": "eleven_v4",
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.05,
+  "tail": 0.12
+ },
+ "fact_source": "Gneezy, Haruvy & Yafe (2004), The Inefficiency of Splitting the Bill: rund 36 % mehr bestellt bei gleich geteilter Rechnung, 80 % wuerden lieber einzeln zahlen. https://ideas.repec.org/a/ecj/econjl/v114y2004i495p265-280.html ; https://res.org.uk/mediabriefing/splitting-a-restaurant-bill-equally-leads-to-selfish-behaviour/ | Patrick & Hagtvedt (2012), I don't vs. I can't: 64 % gegen 39 % waehlten den gesunden Snack. https://www.bauer.uh.edu/vpatrick/docs/dontversuscant.pdf",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "The five most *expensive* words at any dinner:",
+   "pause": 0.12
+  },
+  {
+   "id": "h2",
+   "text": "\"Let's just split it *evenly!*\"",
+   "clip": "voice_cache/liam_split.wav",
+   "pause": 0.3
+  },
+  {
+   "id": "h3",
+   "text": "You had fries. He had the *lobster.* Guess who's paying for the lobster.",
+   "pause": 0.36,
+   "in": 0.24
+  },
+  {
+   "id": "s1",
+   "text": "Day five of solving one money problem a day.",
+   "pause": 0.24
+  },
+  {
+   "id": "a1",
+   "text": "Researchers tested this in a real restaurant. When the bill gets split evenly, people order about *36%*|36 more.",
+   "pause": 0.32
+  },
+  {
+   "id": "a2",
+   "text": "But here's the crazy part. *80%*|80 would actually rather pay for their *own.*",
+   "pause": 0.32
+  },
+  {
+   "id": "a3",
+   "text": "So almost the whole table *wants* to say it. And nobody does.",
+   "pause": 0.4,
+   "in": 0.26
+  },
+  {
+   "id": "f0",
+   "text": "So *YOU* say it. Steal these three lines.",
+   "pause": 0.34
+  },
+  {
+   "id": "f1",
+   "text": "One, *BEFORE* you order: \"I'll get my *own* check.\"",
+   "pause": 0.4,
+   "in": 0.24
+  },
+  {
+   "id": "f2",
+   "text": "Two, change one word. Not \"I can't.\" \"I *DON'T.*\"",
+   "pause": 0.34,
+   "in": 0.3
+  },
+  {
+   "id": "f3",
+   "text": "In one study, *39%*|39 resisted temptation with \"I can't.\" With \"I don't\"? *64%.*|64",
+   "pause": 0.34,
+   "in": 0.26
+  },
+  {
+   "id": "f4",
+   "text": "\"I can't\" sounds like a *maybe.* \"I don't\" sounds like a *rule.*",
+   "pause": 0.4
+  },
+  {
+   "id": "f5",
+   "text": "Three, for the big plans: \"That's not in my budget. But I'm free *Sunday.* My place?\"",
+   "pause": 0.4,
+   "in": 0.24
+  },
+  {
+   "id": "p1",
+   "text": "You said no to the *price.* Not to the *person.*",
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "text": "*Send* this to the friend who always orders the lobster.",
+   "pause": 0.36
+  },
+  {
+   "id": "c2",
+   "text": "Tomorrow: how to get a *discount* just by asking. Without it being awkward.",
+   "pause": 0.3
+  },
+  {
+   "id": "c3",
+   "text": "You just learned to say no. So say *yes* to this: *follow.*",
+   "pause": 0.32
+  },
+  {
+   "id": "c4",
+   "text": "And next time you're out, listen for..."
+  }
+ ]
+}

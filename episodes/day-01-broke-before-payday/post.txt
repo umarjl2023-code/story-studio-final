@@ -1,0 +1,20 @@
+TIKTOK
+Beschreibung: Day 1 of making your For You page productive: same paycheck, but he's broke 5 days early 💸 Save this for payday.
+Voice: elevenlabs.io
+Hashtags: #moneytips #budgeting #payday #personalfinance #fyp
+Fester Kommentar: How many days before payday do YOU run out? Be honest 👇 (Tomorrow: what if your money expired in 30 days?)
+Cover: cover.jpg hochladen (geht das nicht: Bild bei 0:01 (SAME JOB, $0 gegen $143) wählen)
+Schalter: „KI-generierte Inhalte" einschalten (KI-Stimme)
+
+YOUTUBE SHORTS
+Titel: Why you're broke 5 days before payday (Day 1) | elevenlabs.io
+Beschreibung: Same job, same paycheck, but she still has money left. The 2-minute payday plan in 4 steps. How many days before payday do you run out? #moneytips #budgeting #shorts
+Source: Bank data study: Pagel & Vardardottir, 2016 (Iceland).
+Voice: elevenlabs.io
+
+WANN POSTEN (Europe/Berlin)
+TikTok: Sa., 26.12.2026, 19:00   YouTube: Sa., 26.12.2026, 19:00   (19 Uhr Berlin = 13 Uhr New York, 18 Uhr London)
+Nächste Folge: 24 Stunden später, gleiche Uhrzeit
+
+GEWOLLTE REAKTION (Test, siehe erkenntnisse.md): Speichern („Save this")
+HINWEIS STIMME: Mit ElevenLabs-Gratisplan erzeugt. Deshalb steht „elevenlabs.io" im Titel/Text, und das Video darf so nicht zum Geldverdienen genutzt werden.

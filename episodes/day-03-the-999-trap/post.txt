@@ -1,0 +1,20 @@
+TIKTOK
+Beschreibung: Day 3: people guess they spend $86 a month on subscriptions. The real number? 😳 Comment how many you found.
+Voice: elevenlabs.io
+Hashtags: #subscriptions #moneytips #savemoney #personalfinance #fyp
+Fester Kommentar: How many forgotten subscriptions did you find? Drop the number 👇 (Tomorrow: how stores trick you the second you walk in)
+Cover: cover.jpg hochladen (geht das nicht: Bild bei 0:02 (YOU FORGOT IT) wählen)
+Schalter: „KI-generierte Inhalte" einschalten (KI-Stimme)
+
+YOUTUBE SHORTS
+Titel: The $9.99 trap you forgot about (Day 3) | elevenlabs.io
+Beschreibung: Search these 3 words in your email and find every subscription you forgot. How many did you find? #savemoney #subscriptions #shorts
+Source: C+R Research, 2022 (US).
+Voice: elevenlabs.io
+
+WANN POSTEN (Europe/Berlin)
+TikTok: Mo., 28.12.2026, 19:00   YouTube: Mo., 28.12.2026, 19:00   (19 Uhr Berlin = 13 Uhr New York, 18 Uhr London)
+Nächste Folge: 24 Stunden später, gleiche Uhrzeit
+
+GEWOLLTE REAKTION (Test, siehe erkenntnisse.md): Kommentar („Comment how many you found")
+HINWEIS STIMME: Mit ElevenLabs-Gratisplan erzeugt. Deshalb steht „elevenlabs.io" im Titel/Text, und das Video darf so nicht zum Geldverdienen genutzt werden.
