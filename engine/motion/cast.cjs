@@ -10,7 +10,7 @@ const tube = (d, w, fill, out = C.line, ow = 5) => { pathd(d, { col: out, lw: w 
 const POSE = {
   idle: { l: [-74, -152], r: [74, -152] }, hips: { l: [-58, -172], r: [58, -172] }, cheer: { l: [-104, -430], r: [104, -430] }, shrug: { l: [-128, -236], r: [128, -236] },
   phone: { l: [-20, -232], r: [44, -226] }, point: { l: [-74, -152], r: [150, -300] }, pointL: { l: [-150, -300], r: [74, -152] }, facepalm: { l: [-74, -152], r: [18, -346] }, think: { l: [-30, -208], r: [30, -296] },
-  hold: { l: [-62, -218], r: [62, -218] }, pray: { l: [-9, -250], r: [9, -250] }, head: { l: [-66, -372], r: [66, -372] }, slump: { l: [-60, -128], r: [60, -128] }, sip: { l: [-74, -152], r: [36, -300] }, wave: { l: [-74, -152], r: [118, -386] }, fist: { l: [-74, -152], r: [138, -236] }, fistL: { l: [-138, -236], r: [74, -152] },
+  hold: { l: [-62, -218], r: [62, -218] }, pray: { l: [-13, -252], r: [13, -252] }, head: { l: [-66, -372], r: [66, -372] }, slump: { l: [-60, -128], r: [60, -128] }, sip: { l: [-74, -152], r: [36, -300] }, wave: { l: [-74, -152], r: [118, -386] }, fist: { l: [-74, -152], r: [138, -236] }, fistL: { l: [-138, -236], r: [74, -152] },
   up: { l: [-74, -152], r: [96, -436] }, cross: { l: [34, -216], r: [-34, -210] }, carry: { l: [-74, -152], r: [96, -120] }, push: { l: [96, -214], r: [128, -214] }, shh: { l: [-74, -152], r: [10, -326] }, run: { l: [-86, -236], r: [86, -196] } };
 const poseMix = (a, b, k) => { const p = POSE[a], q = POSE[b]; return { l: [lerp(p.l[0], q.l[0], k), lerp(p.l[1], q.l[1], k)], r: [lerp(p.r[0], q.r[0], k), lerp(p.r[1], q.r[1], k)], lb: k < .5 ? p.lb : q.lb, rb: k < .5 ? p.rb : q.rb }; };
 
@@ -54,7 +54,7 @@ function guy(x, y, t, o = {}) {
     const L = [...P0.l], R = [...P0.r]; L[1] += br * .8; R[1] += br * .8;
     if (legs && !sit) for (const q of [-1, 1]) { const ph = step + (q > 0 ? Math.PI : 0), fx = q * 27 + Math.sin(ph) * (step ? 52 : 0), fy = step ? -Math.max(0, Math.cos(ph)) * 30 : 0, j = joint(q * 23, -146, fx, -14 + fy, 67, 67, step ? -1 : -q * .2); tube(`M${q * 23} -146 L${j.x} ${j.y} L${j.bx} ${j.by}`, 27, pants, C.line, ow); box(j.bx - 17 + (step ? 7 : q * 5), j.by - 2, 40, 21, 10, '#fff', '#0b0c12', 3); }
     const arm = (q, h, b) => { const j1 = joint(q * 50, -250 + br, h[0], h[1], 66, 66, 1), j2 = joint(q * 50, -250 + br, h[0], h[1], 66, 66, -1), sc = j => q * j.x + j.y * .7; const j = b ? (b > 0 ? j1 : j2) : sc(j1) >= sc(j2) ? j1 : j2; tube(`M${q * 50} ${-250 + br} Q${j.x + (j.x - (q * 50 + j.bx) / 2) * .35} ${j.y + (j.y - (-250 + br + j.by) / 2) * .35} ${j.bx} ${j.by}`, 27, col, C.line, ow); circ(j.bx, j.by, 16, skin, C.line, ow - 1); return [j.bx, j.by]; };
-    const backArm = front === 'both' ? null : front === 'l' ? 1 : -1;
+    const backArm = front === 'both' || (!front && pose === 'pray') ? null : front === 'l' ? 1 : -1;
     // Koerper
     const by = br * .6; const torso = new Path2D(`M-54 ${-268 + by} Q-62 -200 -60 -142 Q-58 -126 -42 -126 L42 -126 Q58 -126 60 -142 Q62 -200 54 ${-268 + by} Q0 ${-300 + by} -54 ${-268 + by}Z`);
     if (!noArms && backArm) { if (backArm < 0) arm(-1, L, P0.lb); else arm(1, R, P0.rb); }
