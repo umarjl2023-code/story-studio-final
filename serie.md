@@ -21,7 +21,7 @@
   → Warum es passiert (1 geprüfter Fakt) → 3–4 Schritte → Vorher/Nachher → Spickzettel mit einem Aufruf → Vorschau auf morgen → Folgen → Schleife zum Anfang.
 - **Follower-Bausteine** (immer drin): Tag-Nummer oben, „x % SOLVED"-Balken, Vorschau auf die nächste Folge, Liste der Folgen mit Schloss, eigener Folgen-Satz.
 - **Titelbilder**: `cover.jpg`, immer gleicher Aufbau (DAY n, zwei Titelzeilen, Figur).
-- **Profil** (damit Besucher folgen): Bio „Solving one money problem for you a day 💸 New video every day, 7 PM". Day 1 oben anpinnen. Immer die passende `cover.jpg` benutzen.
+- **Profil** (damit Besucher folgen): Bio „Solving one money problem for you a day 💸 New video every day". Day 1 oben anpinnen. Immer die passende `cover.jpg` benutzen.
 - Bereits angekündigt: **Day 6 = Rabatt bekommen, nur durch Fragen**, **Day 7 = Was, wenn jeder deinen Kontostand sehen könnte?**
 - Figuren: *Him* (blaue Kapuze, macht die Fehler), *Her* (grün, Dutt, hat's im Griff), *Max* (rot, blonde Zacken, gibt gern aus), *Zoe* (pink, Bob), *Penny* (Münze mit Hüten).
 
