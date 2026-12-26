@@ -43,6 +43,7 @@
 (Je Serie festhalten, welche Rolle welche Stimme hat, damit sie in jedem Teil gleich klingt.)
 - **Ich mache deine For You Page jeden Tag produktiver** (ab Tag 6): Erzähler = Männerstimme von ElevenLabs. Vorschlag „Ben" (`aTTiK3YzK3dXETpuDE2h`, über vidIQ, Skript am Stück aus `voice_cache/text.txt`,
   14 vidIQ-Credits je Video). Alternative „Mark" (`xj61lbryotizgwAuHImw`, direkt bei ElevenLabs, rund 990 Credits je Video). **Freigabe der Kosten durch den Nutzer steht noch aus (Stand 26.12.2026)**: vorher nichts ausgeben.
+  `vorschau.mp4` in den Ordnern Tag 6–10 hat nur eine Platzhalter-Stimme: nicht posten, nach dem Rendern von `final.mp4` löschen.
   Nach der Freigabe je Folge: Aufnahme als `voice_cache/raw.mp3` speichern → `tools/motion_voice.py` → `motion.cjs … cues` → `motion_sound.py` → `motion.cjs … cover` → `motion.cjs … video` (30 Bilder/s).
 - **One money problem a day**: Erzählerin = ElevenLabs „Jessica" (`cgSgspJ2msm6clMCkdW9`, Modell `eleven_v4`), Zwischenrufe = ElevenLabs „Liam" (`TX3LPaxmHKxFdv7VOQHJ`).
   Tempo 1.05. Aufnahmen liegen in `episodes/<folge>/voice_cache/`. Gratisplan: „elevenlabs.io" muss im Titel stehen, nicht zum Geldverdienen.
