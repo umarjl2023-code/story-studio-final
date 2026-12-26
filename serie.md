@@ -53,7 +53,11 @@
   14 vidIQ-Credits je Video). Alternative „Mark" (`xj61lbryotizgwAuHImw`, direkt bei ElevenLabs, rund 990 Credits je Video). **Freigabe der Kosten durch den Nutzer steht noch aus (Stand 26.12.2026)**: vorher nichts ausgeben.
   `vorschau.mp4` in den Ordnern Tag 6–10 hat nur eine Platzhalter-Stimme: nicht posten, nach dem Rendern von `final.mp4` löschen.
   Nach der Freigabe je Folge: Aufnahme als `voice_cache/raw.mp3` speichern → `tools/motion_voice.py` → `motion.cjs … cues` → `motion_sound.py` → `motion.cjs … cover` → `motion.cjs … video` (30 Bilder/s).
-- **Englische Fassung (Day 6–10)**: Erzähler = ElevenLabs „Liam" (`TX3LPaxmHKxFdv7VOQHJ`, jung, energisch, amerikanisch) über vidIQ, Skript am Stück aus `voice_cache/text.txt`,
-  Angebot vom 26.12.2026: 14 vidIQ-Credits je Video, 70 für alle fünf. **Freigabe durch den Nutzer steht noch aus**: vorher nichts ausgeben. Ablauf danach wie oben.
+- **Englische Fassung (Day 6–10)**: Stimme noch offen (Stand 26.12.2026). „Liam" (`TX3LPaxmHKxFdv7VOQHJ`) hat der Nutzer **abgelehnt**, er will die Stimme aus seinen Beispielvideos.
+  Das ist sehr wahrscheinlich ElevenLabs „Sarah" (`EXAVITQu4vr4xnSDxMaL`, Frau, ruhig, seriös, amerikanisch) in normalem Tempo: im Stimmvergleich mit 1.873 Hörproben mit drei Modellen jedes Mal Platz 1.
+  Nur das Beispiel „Money follows systems" spricht jemand anderes, am ehesten „Victoria" (`qSeXEcewz7tA0Q0qk9fH`, nur mit ElevenLabs-Abo).
+  Hörproben verschickt: 1 Sarah, 2 Brian (`nPczCjzI2devNBz1zQrb`), 3 Adam (`pNInz6obpgDQGcFmaJgB`), 4 Eric (`cjVigY5qzO86Huf0OWal`), 5 Victoria.
+  **Erst wenn der Nutzer eine Nummer nennt und die Kosten freigibt, vertonen** (vorher kein Video, keine Credits): 1–4 über vidIQ, Skript am Stück aus `voice_cache/text.txt`,
+  14 vidIQ-Credits je Video, 70 für alle fünf. Ablauf danach wie oben.
 - **One money problem a day**: Erzählerin = ElevenLabs „Jessica" (`cgSgspJ2msm6clMCkdW9`, Modell `eleven_v4`), Zwischenrufe = ElevenLabs „Liam" (`TX3LPaxmHKxFdv7VOQHJ`).
   Tempo 1.05. Aufnahmen liegen in `episodes/<folge>/voice_cache/`. Gratisplan: „elevenlabs.io" muss im Titel stehen, nicht zum Geldverdienen.
