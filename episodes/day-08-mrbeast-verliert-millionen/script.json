@@ -1,0 +1,97 @@
+{
+ "title": "Tag 8: Warum MrBeast mit seinen Videos Millionen verliert",
+ "series": "Ich mache deine For You Page jeden Tag produktiver",
+ "day": 8,
+ "problem": "Der MrBeast-Trick",
+ "lang": "de",
+ "voice": {
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.0,
+  "tail": 1.1,
+  "ziel": 66
+ },
+ "fact_source": [
+  "https://www.bloomberg.com/news/articles/2025-03-10/mrbeast-makes-more-money-from-feastables-chocolate-than-youtube",
+  "https://fortune.com/2025/03/11/youtube-biggest-star-mrbeast-makes-more-money-chocolate-videos/",
+  "https://www.tubefilter.com/2025/03/11/mrbeast-beast-industries-investor-pitch-deck-feastables/",
+  "https://verbund.edeka/presse/pressemeldungen/schoko-marke-des-weltweit-groessten-youtubers-kommt-nach-deutschland-kooperation-mit-mrbeast-feastables-schokolade-exklusiv-im-edeka-verbund/"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "text": "MrBeast hat mit seinen Videos *80*|achtzig Millionen Dollar *verloren.*",
+   "pause": 0.25
+  },
+  {
+   "id": "h2",
+   "text": "In *einem* Jahr. Und trotzdem machen sie ihn *reich.*",
+   "pause": 0.4
+  },
+  {
+   "id": "bump",
+   "text": "Tag 8: Ich mache deine For You Page jeden Tag *produktiver.*",
+   "pause": 0.3
+  },
+  {
+   "id": "a1",
+   "text": "2024 brachten Videos und Amazon-Show fast *250* Millionen Dollar ein.",
+   "pause": 0.28
+  },
+  {
+   "id": "a2",
+   "text": "Klingt irre. Aber ein *einziges* Video kostet 3|drei bis 4|vier Millionen.",
+   "pause": 0.3
+  },
+  {
+   "id": "a3",
+   "text": "Unterm Strich: *80*|achtzig Millionen *Minus.*",
+   "pause": 0.5
+  },
+  {
+   "id": "b1",
+   "text": "Und jetzt die *Schokolade.*",
+   "pause": 0.4
+  },
+  {
+   "id": "b2",
+   "text": "Im selben Jahr auch rund 250 Millionen Umsatz. Nur diesmal mit über *20*|zwanzig Millionen *Gewinn.*",
+   "pause": 0.35
+  },
+  {
+   "id": "b3",
+   "text": "Eine Tafel *Schokolade* verdient also mehr als der größte YouTube-Kanal der *Welt.*",
+   "pause": 0.45
+  },
+  {
+   "id": "c1",
+   "text": "Kein Zufall. Sein Geschäftsführer nennt die Videos eine Investition ins *Marketing.*",
+   "pause": 0.3
+  },
+  {
+   "id": "c2",
+   "text": "Heißt: Du schaust da kein Video. Du schaust *Werbung.* Freiwillig.",
+   "pause": 0.35
+  },
+  {
+   "id": "c3",
+   "text": "Und danach liegt die Tafel bei dir im *Supermarkt.*",
+   "pause": 0.4
+  },
+  {
+   "id": "l1",
+   "text": "Merk dir das für deinen Kanal: Aufrufe sind der *Köder.* Das *Geld* steckt in dem, was du dahinter baust.",
+   "pause": 0.4
+  },
+  {
+   "id": "q1",
+   "text": "Was hättest du lieber: den *Kanal* oder die *Schokolade?*",
+   "pause": 0.45
+  },
+  {
+   "id": "c4",
+   "text": "*Folg* mir. Morgen: zwei Creator, gleiches Handy. Einer macht *0~€,*|null_Euro, einer *10.000.*|zehntausend.",
+   "pause": 0
+  }
+ ],
+ "fps": 30
+}

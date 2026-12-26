@@ -12,7 +12,7 @@ const POSE = {
   phone: { l: [-20, -232], r: [44, -226] }, point: { l: [-74, -152], r: [150, -300] }, pointL: { l: [-150, -300], r: [74, -152] }, facepalm: { l: [-74, -152], r: [18, -346] }, think: { l: [-30, -208], r: [30, -296] },
   hold: { l: [-62, -218], r: [62, -218] }, pray: { l: [-13, -252], r: [13, -252] }, head: { l: [-66, -372], r: [66, -372] }, slump: { l: [-60, -128], r: [60, -128] }, sip: { l: [-74, -152], r: [36, -300] }, wave: { l: [-74, -152], r: [118, -386] }, fist: { l: [-74, -152], r: [138, -236] }, fistL: { l: [-138, -236], r: [74, -152] },
   up: { l: [-74, -152], r: [96, -436] }, cross: { l: [34, -216], r: [-34, -210] }, carry: { l: [-74, -152], r: [96, -120] }, push: { l: [96, -214], r: [128, -214] }, shh: { l: [-74, -152], r: [10, -326] }, run: { l: [-86, -236], r: [86, -196] } };
-const poseMix = (a, b, k) => { const p = POSE[a], q = POSE[b]; return { l: [lerp(p.l[0], q.l[0], k), lerp(p.l[1], q.l[1], k)], r: [lerp(p.r[0], q.r[0], k), lerp(p.r[1], q.r[1], k)], lb: k < .5 ? p.lb : q.lb, rb: k < .5 ? p.rb : q.rb }; };
+const poseMix = (a, b, k) => { const p = typeof a === 'string' ? POSE[a] : a, q = typeof b === 'string' ? POSE[b] : b; return { l: [lerp(p.l[0], q.l[0], k), lerp(p.l[1], q.l[1], k)], r: [lerp(p.r[0], q.r[0], k), lerp(p.r[1], q.r[1], k)], lb: k < .5 ? p.lb : q.lb, rb: k < .5 ? p.rb : q.rb }; };
 
 // Gesicht (Zentrum 0,0; Radius 62)
 function face(t, { eyes = 'dot', mouth = 'smile', brow = 0, lift = 0, look = 0, looky = 0, blink = true, seed = 1, sweat = 0, tear = 0, blush = 0, ink = '#12131b', talk = 0 } = {}) {

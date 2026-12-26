@@ -61,7 +61,7 @@ function frame(ep, t) {
   init(); S.t = t; const T = ep.T; S.T = T; const sc = ep.scenes; let i = sc.findIndex(q => t >= q.from && t < q.to); if (i < 0) i = t < sc[0].from ? 0 : sc.length - 1; let a = sc[i], b = null, k = 0, tr = null;
   const nx = sc[i + 1], pv = sc[i - 1]; const D = q => (q && q.trans && q.trans.d) || 0;
   if (nx && nx.trans && t > nx.from - D(nx) / 2) { b = nx; tr = nx.trans; k = seg(t, nx.from - D(nx) / 2, D(nx)); } else if (pv && a.trans && t < a.from + D(a) / 2) { b = a; a = pv; tr = b.trans; k = seg(t, b.from - D(b) / 2, D(b)); }
-  OUT.x.setTransform(1, 0, 0, 1, 0, 0); S.c = OUT.x; const m = ep.bg ? ep.bg(t) : {}; background(t, m);
+  OUT.x.setTransform(1, 0, 0, 1, 0, 0); S.c = OUT.x; const m = ep.bg ? ep.bg(t) : {}; (ep.kulisse || background)(t, m);
   let src;
   if (!b) { drawScene(A, a, t); src = A; } else {
     drawScene(A, a, t); drawScene(B, b, t); wipe(X); const ty = tr.type || 'whip', e = E.ioC(k), v = Math.sin(k * Math.PI);
@@ -72,7 +72,7 @@ function frame(ep, t) {
     else { smear(X, A.cv, [0, 0], [0, 0], 1 - k); smear(X, B.cv, [0, 0], [0, 0], k); }
     src = X; }
   bloom(src.cv, m.bloom ?? 1); OUT.x.drawImage(src.cv, 0, 0);
-  const cs = b && k > .5 ? b : a; wipe(U); S.c = U.x; if (!cs.noHud) header(t, T, ep); if (!cs.noCap) captions(t, ep.caps, { col: ep.capCol ? ep.capCol(t) : C.yellow, y: cs.capY || 1392 }); if (ep.over) ep.over(t, U.x);
+  const cs = b && k > .5 ? b : a; wipe(U); S.c = U.x; if (!cs.noHud) (ep.kopf || header)(t, T, ep); if (!cs.noCap) captions(t, ep.caps, { col: ep.capCol ? ep.capCol(t) : C.yellow, y: cs.capY || 1392 }); if (ep.over) ep.over(t, U.x);
   OUT.x.save(); OUT.x.drawImage(VIG.cv, 0, 0); OUT.x.restore(); wipe(G1); G1.x.filter = 'blur(5px)'; G1.x.drawImage(U.cv, 0, 0, W / 4, H / 4); G1.x.filter = 'none'; OUT.x.save(); OUT.x.globalCompositeOperation = 'lighter'; OUT.x.globalAlpha = .32; OUT.x.drawImage(G1.cv, 0, 0, W, H); OUT.x.restore(); OUT.x.drawImage(U.cv, 0, 0);
   for (const f of ep.flashes || []) { const q = kick(t, f.at, f.d || .3); if (q > 0) { OUT.x.save(); OUT.x.globalCompositeOperation = 'lighter'; OUT.x.globalAlpha = q * (f.a || .5); OUT.x.fillStyle = f.col || '#fff'; OUT.x.fillRect(0, 0, W, H); OUT.x.restore(); } }
   OUT.x.save(); OUT.x.globalCompositeOperation = 'lighter'; OUT.x.drawImage(NOISE.cv, 0, 0); OUT.x.restore(); return OUT.cv;

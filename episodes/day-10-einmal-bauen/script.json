@@ -1,0 +1,92 @@
+{
+ "title": "Tag 10: 3 Tage Arbeit, 50.000 Dollar am Tag",
+ "series": "Ich mache deine For You Page jeden Tag produktiver",
+ "day": 10,
+ "problem": "System statt Fleiß",
+ "lang": "de",
+ "voice": {
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.0,
+  "tail": 1.1,
+  "ziel": 66
+ },
+ "fact_source": [
+  "https://www.macrumors.com/2014/02/11/flappy-bird-pulled-addictive-product/",
+  "https://www.forbes.com/sites/lananhnguyen/2014/02/11/exclusive-flappy-bird-creator-dong-nguyen-says-app-gone-forever-because-it-was-an-addictive-product/",
+  "https://www.gamespot.com/articles/painfully-difficult-flappy-bird-generates-50-000-per-day-in-ad-revenue/1100-6417569/",
+  "https://en.wikipedia.org/wiki/Flappy_Bird"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "text": "Dieser Mann hat *drei Tage* gearbeitet.",
+   "pause": 0.22
+  },
+  {
+   "id": "h2",
+   "text": "Danach bekam er rund *50.000~$.*|fünfzigtausend_Dollar. Jeden *Tag.*",
+   "pause": 0.35
+  },
+  {
+   "id": "h3",
+   "text": "Und dann hat er alles *gelöscht.*",
+   "pause": 0.45
+  },
+  {
+   "id": "bump",
+   "text": "Tag 10: Ich mache deine For You Page jeden Tag *produktiver.*",
+   "pause": 0.3
+  },
+  {
+   "id": "a1",
+   "text": "Er hat Flappy Bird gebaut. *Einmal.* Und das Handyspiel lief millionenfach, auch während er *schlief.*",
+   "pause": 0.35
+  },
+  {
+   "id": "a2",
+   "text": "War er fleißiger als du? Nein. Geld folgt nicht dem *Fleiß.* Geld folgt *Systemen.*",
+   "pause": 0.4
+  },
+  {
+   "id": "b1",
+   "text": "Zwei Leute arbeiten heute 10|zehn Stunden. Gleich *hart.*",
+   "pause": 0.3
+  },
+  {
+   "id": "b2",
+   "text": "Der eine verkauft seine *Zeit:* *200~€.*|zweihundert_Euro. Morgen steht er wieder bei *0.*|null.",
+   "pause": 0.35
+  },
+  {
+   "id": "b3",
+   "text": "Der andere baut etwas für 10~€,|zehn_Euro, das 1.000|tausend Leute kaufen: *10.000~€.*|zehntausend_Euro. Für dieselben 10|zehn Stunden.",
+   "pause": 0.4
+  },
+  {
+   "id": "b4",
+   "text": "Klappt das immer? Nein. Aber eine Stunde kannst du garantiert nur *einmal* verkaufen.",
+   "pause": 0.4
+  },
+  {
+   "id": "l1",
+   "text": "3|Drei Dinge laufen ohne dich weiter: ein *Video,* das man findet. Eine *Vorlage,* die man kauft. Ein *Kanal,* dem man vertraut.",
+   "pause": 0.4
+  },
+  {
+   "id": "e1",
+   "text": "Und warum gelöscht? Es machte zu *süchtig,* sagt er.",
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "text": "Also arbeite hart. Aber an etwas, das ohne *dich* läuft.",
+   "pause": 0.35
+  },
+  {
+   "id": "c2",
+   "text": "*Folg* mir. Morgen: 5|fünf Fehler, die deinem Kanal über Nacht das Geld *abdrehen.*",
+   "pause": 0
+  }
+ ],
+ "fps": 30
+}

@@ -21,6 +21,16 @@ Danach `post.txt`, Eintrag in `serie.md`.
 - Titel y ≈ 390–440, Hauptbild y 330–1240, Untertitel y ≈ 1392, darunter nichts Wichtiges. Rechts ab x 960 liegen die TikTok-Knöpfe.
 - Keine echten Marken. Höchstens 4 Schritte, jeder in 5 Wörtern lesbar.
 
+## Look „Netz" (deutsche Serie ab Tag 6: Creator-Geld)
+Schwarze Bühne mit roten Leiterbahnen, Neon-Karten, Anzug-Figur, weiße Silhouetten. Alles in `netz.cjs`, Muster: `episodes/day-10-einmal-bauen/scenes.cjs`.
+- `script.json`: `"lang": "de"`, `"fps": 30`, `voice.ziel` = gewünschte Länge in Sekunden (streckt Pausen, dann höchstens 6 % langsamer). Zahlen als `50.000~$|fünfzigtausend_Dollar`.
+- `scenes.cjs` gibt zusätzlich zurück: `kulisse: netz` (Leiterbahnen) oder `raster`, `kopf` (Kopfzeile „TAG n"), `bg` und `capCol` als Farbverlauf (`grade`).
+- Feste Bausteine: `tafel` (TAG n, Müll-Feed wird Mehrwert-Feed), `merk` (Liste zum Speichern), `knopf` (weißer Knopf mit Symbol), `folgen` (Folgen-Karte), `titelbild` (Cover).
+- Figuren: `boss` (Anzug, Sonnenbrille; `mund`, `talk`, `schweiss`, `hold`) und `mensch` (Silhouette; `sitzt`, `col`). `pose` darf auch `{ l: [x, y], r: [x, y] }` sein (freie Handpunkte).
+- Bühne/Text: `ueber`, `knall`, `rolle` (rollende Ziffern), `zahl`, `karte`, `stempel`, `siegel`, `kleingedruckt`, `strahlen`, `kegel`, `boden`, `geteilt` (Split-Screen mit wandernder Linie).
+- Geld und Technik: `muenzen muenze geldregen beleg waage maschine zahnrad`, `handy player fernseher laptop kamera filmstreifen profil kalenderblatt uhr stoppuhr batterie lupe rad`, `spiel vogel bett mond schoko flamme krone hand blase`.
+- Kopfzeile y 228–282, Überschrift y 392, Szene y 330–1250, Kleingedrucktes y ≈ 1268, Untertitel ab y 1300. Stempel höchstens 800 breit, sonst stoßen sie an den Rand.
+
 ## Bausteine
 - `core.cjs`: Zeit (`seg an pop kick wob count`), Zeichnen (`at box circ line pathd glow txt words pill icon`), Effekte (`burst confetti ring speedLines cam shakeXY`).
 - `cast.cjs`: `guy` (Posen: idle hips cheer shrug phone point think hold pray head slump sip wave up cross carry run …; Mimik über `mood`), `coin` (Penny), `bust`.

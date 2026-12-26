@@ -18,3 +18,6 @@ vorlagen/**/timing.json
 vorlagen/**/voice_cache/
 vorlagen/**/final.mp4
 episodes/*/.teile/
+
+# Platzhalter-Stimme (nur zum Bauen, nie ausliefern)
+episodes/*/voice_cache/raw_test.wav

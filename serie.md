@@ -14,18 +14,35 @@
 | One money problem a day (EN) | Day 3 – The $9.99 trap | `day-03-the-999-trap` | – (Aufruf: Comment) | – | geplant 28.12.2026, 19:00 |
 | One money problem a day (EN) | Day 4 – How stores trick you | `day-04-how-stores-trick-you` | – (Aufruf: Send) | – | geplant 29.12.2026, 19:00 |
 | One money problem a day (EN) | Day 5 – How to say no | `day-05-how-to-say-no` | – (Aufruf: Send) | – | geplant 30.12.2026, 19:00 |
+| Tag n: Ich mache deine For You Page produktiver (DE) | Tag 6 – 1 Million Aufrufe: wer zahlt am meisten? | `day-06-eine-million-aufrufe` | – (Aufruf: Speichern) | – | geplant 27.12.2026, 19:00 |
+| Tag n: Ich mache deine For You Page produktiver (DE) | Tag 7 – YouTube wird doppelt so schwer | `day-07-youtube-doppelt-so-schwer` | – (Aufruf: Weiterschicken) | – | geplant 28.12.2026, 19:00 |
+| Tag n: Ich mache deine For You Page produktiver (DE) | Tag 8 – MrBeast verliert Millionen | `day-08-mrbeast-verliert-millionen` | A Kanal / B Schokolade | – | geplant 29.12.2026, 19:00 |
+| Tag n: Ich mache deine For You Page produktiver (DE) | Tag 9 – 0 € gegen 10.000 € | `day-09-null-gegen-zehntausend` | Nummer 1–5 | – | geplant 30.12.2026, 19:00 |
+| Tag n: Ich mache deine For You Page produktiver (DE) | Tag 10 – 3 Tage Arbeit, 50.000 $ am Tag | `day-10-einmal-bauen` | – (Aufruf: Speichern) | – | geplant 31.12.2026, 13:00 |
 
-### Serie „One money problem a day" (Ziel: Follower)
+### Serie „Ich mache deine For You Page jeden Tag produktiver" (ab Tag 6, aktuelle Serie)
+- **Deutsch, 9:16, 30 Bilder/s, 65–75 s, Männerstimme.** Zielgruppe: Leute, die mit TikTok/YouTube Geld verdienen wollen. **Keine Alltags- oder Spartipps.**
+- Themen und Aufbau wie die Vorbild-Videos des Nutzers (Creator-Geld: wer zahlt mehr, Regeländerungen, MrBeast, 0 € gegen 10.000 €, Systeme), Texte und Figuren selbst gemacht.
+- Look: `engine/motion/netz.cjs` (schwarze Bühne, rote Leiterbahnen oder Raster, Neon-Karten, Anzug-Figur mit Sonnenbrille, weiße Silhouetten).
+- Ablauf: Hook (ganzer Gedanke steht ab Bild 1 als Text da, dazu Rätsel oder Widerspruch) → Tafel „TAG n: Ich mache deine For You Page jeden Tag produktiver"
+  → 3–5 Stationen mit geprüften Zahlen → Liste/Tabelle zum Speichern oder A/B-Frage → „Folg mir" mit Knopf → „MORGEN: TAG n+1" mit offener Frage.
+- Hauptfigur: *Boss* (`boss()`: schwarzer Anzug, rote Krawatte, Sonnenbrille, braune Haare; eigene Figur, nicht die der Vorbild-Kanäle). Gegenfigur: weiße Silhouette (`mensch()`).
+- Bereits angekündigt: **Tag 11 = 5 Fehler, die deinem Kanal über Nacht das Geld abdrehen.**
+- Vor dem 1. Februar 2027 posten (Tag 6 und 7 reden über die neuen YouTube-Regeln), Tag 7 spätestens am 31.12.2026.
+
+### Serie „One money problem a day" (Tag 1–5, eingestellt am 26.12.2026: laut Nutzer nicht viral)
 - **Sprache Englisch**, 65–72 s, Motion-Stil (`engine/motion/`, Anleitung in `engine/motion/ANLEITUNG.md`), 60 Bilder/s.
 - **Jede Folge löst genau ein Geldproblem.** Ablauf: Hook (0–3 s, mind. 2 Bild-Ereignisse) → Tafel „DAY n of solving one money problem a day"
   → Warum es passiert (1 geprüfter Fakt) → 3–4 Schritte → Vorher/Nachher → Spickzettel mit einem Aufruf → Vorschau auf morgen → Folgen → Schleife zum Anfang.
 - **Follower-Bausteine** (immer drin): Tag-Nummer oben, „x % SOLVED"-Balken, Vorschau auf die nächste Folge, Liste der Folgen mit Schloss, eigener Folgen-Satz.
 - **Titelbilder**: `cover.jpg`, immer gleicher Aufbau (DAY n, zwei Titelzeilen, Figur).
 - **Profil** (damit Besucher folgen): Bio „Solving one money problem for you a day 💸 New video every day". Day 1 oben anpinnen. Immer die passende `cover.jpg` benutzen.
-- Bereits angekündigt: **Day 6 = Rabatt bekommen, nur durch Fragen**, **Day 7 = Was, wenn jeder deinen Kontostand sehen könnte?**
 - Figuren: *Him* (blaue Kapuze, macht die Fehler), *Her* (grün, Dutt, hat's im Griff), *Max* (rot, blonde Zacken, gibt gern aus), *Zoe* (pink, Bob), *Penny* (Münze mit Hüten).
 
 ## Stimmen pro Serie
 (Je Serie festhalten, welche Rolle welche Stimme hat, damit sie in jedem Teil gleich klingt.)
+- **Ich mache deine For You Page jeden Tag produktiver** (ab Tag 6): Erzähler = Männerstimme von ElevenLabs. Vorschlag „Ben" (`aTTiK3YzK3dXETpuDE2h`, über vidIQ, Skript am Stück aus `voice_cache/text.txt`,
+  14 vidIQ-Credits je Video). Alternative „Mark" (`xj61lbryotizgwAuHImw`, direkt bei ElevenLabs, rund 990 Credits je Video). **Freigabe der Kosten durch den Nutzer steht noch aus (Stand 26.12.2026)**: vorher nichts ausgeben.
+  Nach der Freigabe je Folge: Aufnahme als `voice_cache/raw.mp3` speichern → `tools/motion_voice.py` → `motion.cjs … cues` → `motion_sound.py` → `motion.cjs … cover` → `motion.cjs … video` (30 Bilder/s).
 - **One money problem a day**: Erzählerin = ElevenLabs „Jessica" (`cgSgspJ2msm6clMCkdW9`, Modell `eleven_v4`), Zwischenrufe = ElevenLabs „Liam" (`TX3LPaxmHKxFdv7VOQHJ`).
   Tempo 1.05. Aufnahmen liegen in `episodes/<folge>/voice_cache/`. Gratisplan: „elevenlabs.io" muss im Titel stehen, nicht zum Geldverdienen.

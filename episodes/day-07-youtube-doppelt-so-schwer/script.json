@@ -1,0 +1,98 @@
+{
+ "title": "Tag 7: YouTube macht Geldverdienen doppelt so schwer",
+ "series": "Ich mache deine For You Page jeden Tag produktiver",
+ "day": 7,
+ "problem": "Der 1. Februar",
+ "lang": "de",
+ "voice": {
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.0,
+  "tail": 1.1,
+  "ziel": 66
+ },
+ "fact_source": [
+  "https://support.google.com/youtube/answer/12843009?hl=en",
+  "https://support.google.com/youtube/thread/451804019/updates-to-the-youtube-partner-program-new-earning-opportunities-changes-to-eligibility",
+  "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/",
+  "https://support.google.com/youtube/answer/13429240?hl=de",
+  "https://www.go-viral.app/de/blog/tiktok-geld-verdienen/"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "text": "YouTube macht Geldverdienen *doppelt* so schwer.",
+   "pause": 0.3
+  },
+  {
+   "id": "h2",
+   "text": "Ab dem *1.|ersten Februar.* Und wer bis dahin nicht drin ist, hat Pech.",
+   "pause": 0.4
+  },
+  {
+   "id": "bump",
+   "text": "Tag 7: Ich mache deine For You Page jeden Tag *produktiver.*",
+   "pause": 0.3
+  },
+  {
+   "id": "a1",
+   "text": "Heute brauchst du 1.000|tausend Abos und *4.000*|viertausend Stunden Wiedergabe in einem Jahr.",
+   "pause": 0.35
+  },
+  {
+   "id": "a2",
+   "text": "Ab Februar: *8.000.*|achttausend.",
+   "pause": 0.5
+  },
+  {
+   "id": "a3",
+   "text": "Da müsste dir *333* Tage lang Tag und Nacht jemand zuschauen. Ohne Pause.",
+   "pause": 0.35
+  },
+  {
+   "id": "a4",
+   "text": "Oder du holst *20*|zwanzig Millionen Shorts-Aufrufe in 90|neunzig Tagen.",
+   "pause": 0.4
+  },
+  {
+   "id": "b1",
+   "text": "Die gute Nachricht: Wer vorher *drin* ist, bleibt *drin.*",
+   "pause": 0.22
+  },
+  {
+   "id": "b1b",
+   "text": "Klick nur bis zum 31.|einunddreißigsten Januar auf die neuen *Regeln.*",
+   "pause": 0.35
+  },
+  {
+   "id": "b2",
+   "text": "Aber die Prüfung dauert etwa einen *Monat.* Wer sich erst Ende Januar bewirbt, kommt vielleicht *zu spät.*",
+   "pause": 0.4
+  },
+  {
+   "id": "t1",
+   "text": "Und TikTok? 10.000|Zehntausend Follower und 100.000|hunderttausend Aufrufe in 30|dreißig Tagen. Stunden zählt da *keiner.*",
+   "pause": 0.35
+  },
+  {
+   "id": "l1",
+   "text": "Die Schlauen machen *beides:* ein *langes* Video für YouTube, die besten Stellen als *Clips* für TikTok.",
+   "pause": 0.25
+  },
+  {
+   "id": "l2",
+   "text": "Eine Idee, *zwei* Gehälter.",
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "text": "*Schick* das jemandem, der sagt: Ich fang nächstes Jahr an.",
+   "pause": 0.35
+  },
+  {
+   "id": "c2",
+   "text": "Und *folg* mir. Morgen: Warum MrBeast mit seinen Videos Millionen *verliert.*",
+   "pause": 0
+  }
+ ],
+ "fps": 30
+}

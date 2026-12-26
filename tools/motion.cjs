@@ -3,16 +3,16 @@
    node tools/motion.cjs episodes/<slug> stills 1.2 5.5 …   -> stills/<zeit>.jpg
    node tools/motion.cjs episodes/<slug> sheet [abstand_s]  -> sheet.jpg (Kontaktbogen)
    node tools/motion.cjs episodes/<slug> cover              -> cover.jpg
-   node tools/motion.cjs episodes/<slug> video [--fps 60] [--jobs 4] -> final.mp4 (Ton aus audio.wav)
+   node tools/motion.cjs episodes/<slug> video [--fps 60] [--jobs 4] (Standard: "fps" aus script.json, sonst 60) -> final.mp4 (Ton aus audio.wav)
                                    … video --from 12 --to 15 -> rechnet nur diese Sekunden neu (Rest liegt in .teile/)
                                    … video --ton -> nur den Ton neu einsetzen */
 const fs = require('fs'), path = require('path'), { spawn, execFileSync } = require('child_process');
-const E = path.join(__dirname, '..', 'engine', 'motion'), M = require(E + '/core.cjs'), K = require(E + '/cast.cjs'), P = require(E + '/props.cjs'), ST = require(E + '/stage.cjs');
+const E = path.join(__dirname, '..', 'engine', 'motion'), M = require(E + '/core.cjs'), K = require(E + '/cast.cjs'), P = require(E + '/props.cjs'), ST = require(E + '/stage.cjs'), NZ = require(E + '/netz.cjs');
 const { loadImage } = require('skia-canvas');
 const [dir, cmd, ...rest] = process.argv.slice(2); const ep = path.resolve(dir), arg = (n, d) => { const i = rest.indexOf('--' + n); return i < 0 ? d : Number(rest[i + 1]); };
 function load() {
   const J = JSON.parse(fs.readFileSync(ep + '/script.json')), T = M.timing(JSON.parse(fs.readFileSync(ep + '/timing.json'))); M.S.T = T;
-  const e = require(ep + '/scenes.cjs')({ ...M, ...K, ...P, ...ST, T, J }); e.T = T; e.J = J; e.day ??= J.day; e.caps ??= ST.buildCaptions(T);
+  const e = require(ep + '/scenes.cjs')({ ...M, ...K, ...P, ...ST, ...NZ, T, J }); e.T = T; e.J = J; e.day ??= J.day; e.caps ??= ST.buildCaptions(T);
   if (Array.isArray(e.scenes[0])) e.scenes = e.scenes.map(([from, type, draw, o = {}], i, a) => ({ from: i ? from : 0, to: i + 1 < a.length ? a[i + 1][0] : T.total + 1, trans: type ? { type, d: o.d || .34 } : null, draw, ...o }));
   e.scenes.forEach((s, i) => { if (s.to <= s.from) throw new Error(`Szene ${i} endet vor ihrem Anfang: ${s.from} -> ${s.to}`); }); return e;
 }
@@ -41,7 +41,7 @@ const run = (args, o = {}) => new Promise((ok, no) => { const p = spawn(process.
     } console.log(`  Teilprozess fertig: ${cnt} Bilder, ${((Date.now() - s0) / cnt).toFixed(0)} ms/Bild`);
   }
   else if (cmd === 'video') {
-    const fps = arg('fps', 60), n = arg('jobs', 4), T = JSON.parse(fs.readFileSync(ep + '/timing.json')), tot = Math.ceil(T.total / 2 - 1e-6), dirT = ep + '/.teile'; fs.mkdirSync(dirT, { recursive: true });
+    const fps = arg('fps', JSON.parse(fs.readFileSync(ep + '/script.json')).fps || 60), n = arg('jobs', 4), T = JSON.parse(fs.readFileSync(ep + '/timing.json')), tot = Math.ceil(T.total / 2 - 1e-6), dirT = ep + '/.teile'; fs.mkdirSync(dirT, { recursive: true });
     const from = rest.includes('--ton') ? 1e9 : arg('from', -1), to = arg('to', from < 0 ? 1e9 : from + .1), name = p => `${dirT}/${String(p).padStart(3, '0')}.mp4`, todo = [...Array(tot).keys()].filter(p => (p * 2 < to && p * 2 + 2 > from) || !fs.existsSync(name(p)));
     for (const f of fs.readdirSync(dirT)) if (parseInt(f) >= tot) fs.unlinkSync(`${dirT}/${f}`);
     await Promise.all([...Array(n).keys()].map(i => todo.filter((_, q) => q % n === i)).filter(q => q.length).map(q => run(['seg', fps, dirT, q.join(',')])));

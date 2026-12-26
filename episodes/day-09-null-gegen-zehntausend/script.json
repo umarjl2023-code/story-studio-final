@@ -1,0 +1,90 @@
+{
+ "title": "Tag 9: 0 Euro gegen 10.000 Euro im Monat",
+ "series": "Ich mache deine For You Page jeden Tag produktiver",
+ "day": 9,
+ "problem": "0 € gegen 10.000 €",
+ "lang": "de",
+ "voice": {
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.0,
+  "tail": 1.1,
+  "ziel": 66
+ },
+ "fact_source": [
+  "https://simonwillison.net/2024/Sep/15/how-to-succeed-in-mrbeast-production/",
+  "https://www.creatorhandbook.net/leaked-document-allegedly-reveals-mrbeasts-secrets-to-youtube-success-the-key-takeaways/"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "text": "Zwei Creator. Gleiches Handy. Gleiche Apps. Gleiche 24 Stunden.",
+   "pause": 0.28
+  },
+  {
+   "id": "h2",
+   "text": "Einer macht *0~€.*|null_Euro. Der andere *10.000.*|zehntausend. Im *Monat.*",
+   "pause": 0.35
+  },
+  {
+   "id": "h3",
+   "text": "Dazwischen liegen 5|fünf Dinge, und Nummer 4|vier tut *weh.*",
+   "pause": 0.4
+  },
+  {
+   "id": "bump",
+   "text": "Tag 9: Ich mache deine For You Page jeden Tag *produktiver.*",
+   "pause": 0.3
+  },
+  {
+   "id": "n1",
+   "text": "Eins: Der mit 0|null filmt los und sucht *dann* die Idee. Der mit 10.000|zehntausend testet erst den *Titel.*",
+   "pause": 0.35
+  },
+  {
+   "id": "n2",
+   "text": "Zwei: Der eine *kopiert* den Trend. Der andere fragt, *warum* er funktioniert.",
+   "pause": 0.35
+  },
+  {
+   "id": "n3",
+   "text": "Drei: Der eine postet nach *Laune.* Der andere nach *Kalender.*",
+   "pause": 0.4
+  },
+  {
+   "id": "n4",
+   "text": "Vier: Der eine zählt Aufrufe. Der andere sucht die *Sekunde,* in der alle wegwischen, und *repariert* sie.",
+   "pause": 0.3
+  },
+  {
+   "id": "n4b",
+   "text": "Selbst MrBeast verlor mal *jeden Dritten* in der ersten Minute.",
+   "pause": 0.4
+  },
+  {
+   "id": "n5",
+   "text": "Fünf: Der eine macht alles *allein* und brennt aus. Der andere gibt ab, was er nicht kann.",
+   "pause": 0.45
+  },
+  {
+   "id": "t1",
+   "text": "Und jetzt das, was dir keiner sagt: Der mit 10.000|zehntausend war auch mal der mit *0.*|null.",
+   "pause": 0.4
+  },
+  {
+   "id": "t2",
+   "text": "Er hat nur aufgehört, *so* zu arbeiten.",
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "text": "*Speicher* dir die Liste und schreib mir: Bei welcher *Nummer* hängst du?",
+   "pause": 0.4
+  },
+  {
+   "id": "c2",
+   "text": "*Folg* mir. Morgen: drei Tage Arbeit, *50.000~$*|fünfzigtausend_Dollar am *Tag.*",
+   "pause": 0
+  }
+ ],
+ "fps": 30
+}
