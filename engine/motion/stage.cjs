@@ -25,11 +25,11 @@ function buildCaptions(T, { max = 15, skip = [] } = {}) {
   out.forEach((q, i) => { const nx = out[i + 1]; q.end = Math.min(nx ? nx.start : T.total, q.words[q.words.length - 1].end + .55); }); return out;
 }
 function captions(t, caps, { y = 1392, col = C.yellow, s = 78 } = {}) {
-  const q = caps.find(x => t >= x.start - .04 && t < x.end - .02); if (!q) return; const ws = q.words.map(w => w.txt.toUpperCase()); const W0 = 810, sp = s * .35;
+  const q = caps.find(x => t >= x.start - .04 && t < x.end - .02); if (!q) return; const ws = q.words.map(w => w.txt.toUpperCase().replace(/'/g, '\u2019').replace(/\u00a0/g, '\u2004')); const W0 = 810, sp = s * .4;
   const ln = [[]]; let cw = 0; const wd = ws.map(w => tw(w, s, 900, -.025)); const tot = wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1); const two = tot > W0, lim = two ? Math.max(tot / 2 * 1.12, Math.max(...wd)) : 1e9;
   ws.forEach((w, i) => { if (ln[ln.length - 1].length && cw + sp + wd[i] > lim && ln.length < 2) { ln.push([]); cw = 0; } ln[ln.length - 1].push(i); cw += wd[i] + sp; });
   const lw = ln.map(l => l.reduce((a, i) => a + wd[i], 0) + sp * (l.length - 1)), fit = Math.min(1, W0 / Math.max(...lw)), lh = s * 1.12 * fit, cur = q.words.reduce((a, w, i) => t >= w.start - .03 ? i : a, 0);
-  ln.forEach((l, li) => { let x = 540 - lw[li] * fit / 2; const yy = y + (li - (ln.length - 1) / 2) * lh; l.forEach(i => { const w = q.words[i], k = pop(t, w.start - .05), v = seg(t, w.start - .05, .07); const px = x + wd[i] * fit / 2; x += (wd[i] + sp) * fit; if (v <= 0) return; const on = i === cur && t < w.end + .25; txt(ws[i], px, yy - (on ? 3 : 0), { s: s * fit, w: 900, ls: -.025, col: on || w.hot ? col : C.white, a: v, sc: lerp(.7, 1, k) * (on ? 1.045 : 1), out: '#050508', ow: 20 * fit }); }); });
+  ln.forEach((l, li) => { let x = 540 - lw[li] * fit / 2; const yy = y + (li - (ln.length - 1) / 2) * lh; l.forEach(i => { const w = q.words[i], k = pop(t, w.start - .05), v = seg(t, w.start - .05, .07); const px = x + wd[i] * fit / 2; x += (wd[i] + sp) * fit; if (v <= 0) return; const on = i === cur && t < w.end + .25; txt(ws[i], px, yy - (on ? 3 : 0), { s: s * fit, w: 900, ls: -.025, col: on || w.hot ? col : C.white, a: v, sc: lerp(.7, 1, k) * (on ? 1 + Math.min(.045, 10 / wd[i]) : 1), out: '#050508', ow: 20 * fit }); }); });
 }
 
 // ---------- Kopfzeile: Tag, "x % SOLVED", Fortschritt, Muenze ----------

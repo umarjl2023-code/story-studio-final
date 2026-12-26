@@ -11,7 +11,7 @@ const E = path.join(__dirname, '..', 'engine', 'motion'), M = require(E + '/core
 const { loadImage } = require('skia-canvas');
 const [dir, cmd, ...rest] = process.argv.slice(2); const ep = path.resolve(dir), arg = (n, d) => { const i = rest.indexOf('--' + n); return i < 0 ? d : Number(rest[i + 1]); };
 function load() {
-  const J = JSON.parse(fs.readFileSync(ep + '/script.json')), T = M.timing(JSON.parse(fs.readFileSync(ep + '/timing.json'))); M.S.T = T;
+  const J = JSON.parse(fs.readFileSync(ep + '/script.json')), T = M.timing(JSON.parse(fs.readFileSync(ep + '/timing.json'))); M.S.T = T; NZ.sprache(J.lang);
   const e = require(ep + '/scenes.cjs')({ ...M, ...K, ...P, ...ST, ...NZ, T, J }); e.T = T; e.J = J; e.day ??= J.day; e.caps ??= ST.buildCaptions(T);
   if (Array.isArray(e.scenes[0])) e.scenes = e.scenes.map(([from, type, draw, o = {}], i, a) => ({ from: i ? from : 0, to: i + 1 < a.length ? a[i + 1][0] : T.total + 1, trans: type ? { type, d: o.d || .34 } : null, draw, ...o }));
   e.scenes.forEach((s, i) => { if (s.to <= s.from) throw new Error(`Szene ${i} endet vor ihrem Anfang: ${s.from} -> ${s.to}`); }); return e;

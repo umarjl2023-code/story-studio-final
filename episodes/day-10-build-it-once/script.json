@@ -1,0 +1,101 @@
+{
+ "title": "Day 10: 3 days of work, $50,000 a day",
+ "series": "Making your For You page more productive every day",
+ "day": 10,
+ "fps": 30,
+ "problem": "$50,000 a day",
+ "lang": "en",
+ "voice": {
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.0,
+  "tail": 1.1,
+  "ziel": 66
+ },
+ "fact_source": [
+  "https://www.forbes.com/sites/lananhnguyen/2014/02/11/exclusive-flappy-bird-creator-dong-nguyen-says-app-gone-forever-because-it-was-an-addictive-product/",
+  "https://www.gamespot.com/articles/painfully-difficult-flappy-bird-generates-50-000-per-day-in-ad-revenue/1100-6417569/",
+  "https://www.macrumors.com/2014/02/11/flappy-bird-pulled-addictive-product/"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "text": "This guy worked for *three* *days.*",
+   "pause": 0.22
+  },
+  {
+   "id": "h2",
+   "text": "After that, he made around *$50,000.*|fifty_thousand_dollars. Every single *day.*",
+   "pause": 0.35
+  },
+  {
+   "id": "h3",
+   "text": "And then he *deleted* it all.",
+   "pause": 0.45
+  },
+  {
+   "id": "bump",
+   "text": "Day~10|Day_ten of making your For You page more *productive.*",
+   "pause": 0.3
+  },
+  {
+   "id": "a1",
+   "text": "He built Flappy Bird. *Once.* And the game ran on millions of phones, even while he was *asleep.*",
+   "pause": 0.35
+  },
+  {
+   "id": "a2",
+   "text": "Did he work harder than you? *No.*",
+   "pause": 0.45
+  },
+  {
+   "id": "a2b",
+   "text": "Money doesn't care about *effort.* Money follows *systems.*",
+   "pause": 0.4
+  },
+  {
+   "id": "b1",
+   "text": "Two people work 10|ten hours today. Equally *hard.*",
+   "pause": 0.3
+  },
+  {
+   "id": "b2",
+   "text": "The first one sells his *time:* *$200.*|two_hundred_dollars. Tomorrow, he's back at *$0.*|zero.",
+   "pause": 0.35
+  },
+  {
+   "id": "b3",
+   "text": "The second one builds a *$10*|ten-dollar product, and 1,000|a_thousand people buy it: *$10,000.*|ten_thousand_dollars. For the same 10|ten hours.",
+   "pause": 0.4
+  },
+  {
+   "id": "b4",
+   "text": "Does that always work? *No.*",
+   "pause": 0.45
+  },
+  {
+   "id": "b4b",
+   "text": "But an hour of your time? You can only sell that *once.*",
+   "pause": 0.4
+  },
+  {
+   "id": "l1",
+   "text": "3|Three things keep running without you: a *video* people find. A *template* people buy. A *channel* people trust.",
+   "pause": 0.4
+  },
+  {
+   "id": "e1",
+   "text": "And why did he delete it? Too *addictive,* he said.",
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "text": "So work hard. But on something that runs without *you.*",
+   "pause": 0.35
+  },
+  {
+   "id": "c2",
+   "text": "*Follow* me. Tomorrow: 5|five mistakes that can shut off your channel's money *overnight.*",
+   "pause": 0
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "title": "Day 7: YouTube is making it twice as hard to get paid",
+ "series": "Making your For You page more productive every day",
+ "day": 7,
+ "fps": 30,
+ "problem": "New YouTube rules",
+ "lang": "en",
+ "voice": {
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.0,
+  "tail": 1.1,
+  "ziel": 66
+ },
+ "fact_source": [
+  "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/",
+  "https://support.google.com/youtube/answer/12843009?hl=en",
+  "https://support.google.com/youtube/thread/451804019/updates-to-the-youtube-partner-program-new-earning-opportunities-changes-to-eligibility",
+  "https://vidiq.com/blog/post/youtube-partner-program-changes-2027/",
+  "https://metricool.com/tiktok-creator-next/"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "text": "YouTube is about to make getting paid *twice* as hard.",
+   "pause": 0.3
+  },
+  {
+   "id": "h2",
+   "text": "Starting *February* *1st.*|first. And if you're not in by then? Tough *luck.*",
+   "pause": 0.4
+  },
+  {
+   "id": "bump",
+   "text": "Day~7|Day_seven of making your For You page more *productive.*",
+   "pause": 0.3
+  },
+  {
+   "id": "a1",
+   "text": "Right now, you need 1,000|a_thousand subscribers and *4,000*|four_thousand watch hours in one year.",
+   "pause": 0.35
+  },
+  {
+   "id": "a2",
+   "text": "In February: *8,000.*|eight_thousand.",
+   "pause": 0.5
+  },
+  {
+   "id": "a3",
+   "text": "That's somebody watching you day and night for *333*|three_hundred_thirty_three days. No breaks.",
+   "pause": 0.35
+  },
+  {
+   "id": "a4",
+   "text": "Or you pull in *20*|twenty million Shorts views in 90|ninety days.",
+   "pause": 0.4
+  },
+  {
+   "id": "b1",
+   "text": "The good news? Get in *before* that, and you *stay* in.",
+   "pause": 0.22
+  },
+  {
+   "id": "b1b",
+   "text": "Just accept the new *terms* by January 31st.|thirty_first.",
+   "pause": 0.35
+  },
+  {
+   "id": "b2",
+   "text": "But the review takes about a *month.* So if you apply in late January, you could be *too* *late.*",
+   "pause": 0.4
+  },
+  {
+   "id": "t1",
+   "text": "And TikTok? 10,000|Ten_thousand followers and 100,000|a_hundred_thousand views in 30|thirty days. *Nobody* counts your hours.",
+   "pause": 0.35
+  },
+  {
+   "id": "l1",
+   "text": "The smart ones do *both:* one *long* video for YouTube, and the best moments as *clips* for TikTok.",
+   "pause": 0.25
+  },
+  {
+   "id": "l2",
+   "text": "One idea, *two* paychecks.",
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "text": "*Send* this to the friend who says: I'll start next year.",
+   "pause": 0.35
+  },
+  {
+   "id": "c2",
+   "text": "And *follow* me. Tomorrow: why MrBeast *loses* millions on his videos.",
+   "pause": 0
+  }
+ ]
+}

@@ -6,7 +6,8 @@ Text-Token "$86|86_dollars" = angezeigt | gesprochen (so, wie Whisper es schreib
 "voice.ziel": 66 = gewuenschte Laenge in Sekunden (Pausen und Tempo werden sanft angepasst).
 "pause" = Stille NACH der Zeile in Sekunden, "in" = groesste erlaubte Pause innerhalb der Zeile.
 "clip": eigene Tondatei (Gastsprecher) statt der Hauptaufnahme.
-Deutsch: "lang": "de" in script.json -> genaue Ausrichtung des bekannten Textes (kleines Modell, wird beim ersten Mal nach voices/ geladen)."""
+"lang": "de" oder "en" in script.json -> genaue Ausrichtung des bekannten Textes (kleines Modell, wird beim ersten Mal nach voices/ geladen).
+Ohne "lang": Whisper (Englisch, Tag 1-5)."""
 import json, re, subprocess, sys, difflib, os
 from pathlib import Path
 import numpy as np
@@ -27,7 +28,7 @@ def words(p, cache):
 
 nrm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
-# ---------------- Deutsch: bekannter Text wird Zeichen fuer Zeichen in den Ton gelegt (CTC, 20 ms genau) ----------------
+# ---------------- Bekannter Text wird Zeichen fuer Zeichen in den Ton gelegt (CTC, 20 ms genau), Deutsch und Englisch ----------------
 EINER = "null eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn".split(); ZEHNER = "x x zwanzig dreißig vierzig fünfzig sechzig siebzig achtzig neunzig".split()
 def zahlwort(n, s=True):
     if n < 20: return "ein" if n == 1 and not s else EINER[n]
@@ -37,12 +38,15 @@ def zahlwort(n, s=True):
 LAUT = dict(you="ju", page="peidsch", youtube="jutjub", youtubevideos="jutjubvideos", youtubekanal="jutjubkanal", shorts="schorts", shortsaufrufe="schortsaufrufe", tiktok="tiktok", creator="krieäiter", mrbeast="misterbiest", flappy="fläppi", bird="börd", amazonshow="ämäsonschou", clips="klips", apps="äpps", handy="händi", handyspiel="händispiel", follower="follouer", marketing="marketing", trend="trend")
 def laut(w):
     w = w.lower().replace("-", ""); w = re.sub(r"\d[\d.]*", lambda m: zahlwort(int(m[0].replace(".", ""))), w); w = re.sub(r"[^a-zäöüß]", "", w); return LAUT.get(w, w)
-def align_de(path, toks):
+LAUT_EN = dict(youtube="youtube", tiktok="ticktock", mrbeast="misterbeast", ceo="seeeeo", mr="mister", amazon="amazon", flappy="flappy")
+def laut_en(w): w = re.sub(r"[^a-z']", "", w.lower().replace("’", "'")); return LAUT_EN.get(w, w).upper()          # Zahlen im Skript immer ausschreiben: "$100|a_hundred_dollars"
+MODELL = {"de": ("Rafaelmstori/wav2vec2-base-german-cv9-onnx", "model_quantized.onnx", "[PAD]", laut), "en": ("Xenova/wav2vec2-base-960h", "onnx/model_quantized.onnx", "<pad>", laut_en)}
+def align(path, toks, lang):
     import onnxruntime as ort, urllib.request
-    d = Path(__file__).resolve().parent.parent / "voices"; d.mkdir(exist_ok=True); mp, vp = d / "ausrichtung-de.onnx", d / "ausrichtung-de.json"
-    for f, n in ((vp, "vocab.json"), (mp, "model_quantized.onnx")):
-        if not f.exists(): print("Lade Ausrichtungs-Modell …"); urllib.request.urlretrieve("https://huggingface.co/Rafaelmstori/wav2vec2-base-german-cv9-onnx/resolve/main/" + n, str(f) + ".teil"); os.replace(str(f) + ".teil", f)
-    V = json.loads(vp.read_text()); sep, blank = V["|"], V["[PAD]"]; a = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
+    repo, datei, leer, laut = MODELL[lang]; d = Path(__file__).resolve().parent.parent / "voices"; d.mkdir(exist_ok=True); mp, vp = d / f"ausrichtung-{lang}.onnx", d / f"ausrichtung-{lang}.json"
+    for f, n in ((vp, "vocab.json"), (mp, datei)):
+        if not f.exists(): print("Lade Ausrichtungs-Modell …"); urllib.request.urlretrieve(f"https://huggingface.co/{repo}/resolve/main/" + n, str(f) + ".teil"); os.replace(str(f) + ".teil", f)
+    V = json.loads(vp.read_text()); sep, blank = V["|"], V[leer]; a = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
     o = ort.SessionOptions(); o.intra_op_num_threads = 4; S = ort.InferenceSession(str(mp), o, providers=["CPUExecutionProvider"]); hop = 320; out = []; B, C = 20 * 16000, 2 * 16000   # 20-s-Fenster mit 2 s Rand
     for i in range(0, len(a), B):
         x = a[max(0, i - C):i + B + C]; x = (x - x.mean()) / (x.std() + 1e-7); L = S.run(None, {"input_values": x[None].astype(np.float32)})[0][0]; k = (i - max(0, i - C)) // hop; out.append(L[k:k + min(B, len(a) - i) // hop])
@@ -84,7 +88,7 @@ def runs(a, thr, mn=.11):
     return out
 
 def main(ep, extra=None, tempo=None):
-    ep = Path(ep); J = json.loads((ep / "script.json").read_text()); V = J["voice"]; raw = load(ep / V["file"]); de = J.get("lang") == "de"; W = [] if de else words(ep / V["file"], ep / "voice_cache" / "words.json")
+    ep = Path(ep); J = json.loads((ep / "script.json").read_text()); V = J["voice"]; raw = load(ep / V["file"]); kn = J.get("lang") in MODELL; W = [] if kn else words(ep / V["file"], ep / "voice_cache" / "words.json")
     main_lines = [l for l in J["lines"] if not l.get("clip")]
     toks = []                                                         # (Zeile, Anzeige, gesprochene Formen)
     for l in main_lines:
@@ -97,7 +101,7 @@ def main(ep, extra=None, tempo=None):
     for a, b, n in sm.get_matching_blocks():
         for k in range(n): hit.setdefault(own[a + k], []).append(W[b + k])
     st = [min(x["s"] for x in hit[i]) if i in hit else None for i in range(len(toks))]; en = [max(x["e"] for x in hit[i]) if i in hit else None for i in range(len(toks))]
-    if de: st, en = align_de(ep / V["file"], toks)
+    if kn: st, en = align(ep / V["file"], toks, J["lang"])
     miss = [toks[i][1] for i in range(len(toks)) if st[i] is None]
     i = 0
     while i < len(toks):                                              # Luecken gleichmaessig fuellen

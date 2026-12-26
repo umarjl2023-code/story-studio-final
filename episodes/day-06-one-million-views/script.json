@@ -1,0 +1,117 @@
+{
+ "title": "Day 6: What 1 million views actually pays you",
+ "series": "Making your For You page more productive every day",
+ "day": 6,
+ "fps": 30,
+ "problem": "1 million views",
+ "lang": "en",
+ "voice": {
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.0,
+  "tail": 1.1,
+  "ziel": 66
+ },
+ "fact_source": [
+  "https://support.google.com/youtube/answer/12843009?hl=en",
+  "https://support.google.com/youtube/answer/6175006?hl=en",
+  "https://vidiq.com/blog/post/youtube-shorts-monetization/",
+  "https://greyjournal.net/hustle/youtube-shorts-pay-per-million-views-2026/",
+  "https://air.io/en/monetization/what-rpm-can-you-expect-from-shorts-in-2026",
+  "https://www.soundstripe.com/blogs/how-much-does-tiktok-pay-per-view",
+  "https://ttcalculator.net/learn/tiktok-pay-us-earnings/",
+  "https://vidiq.com/blog/post/how-much-youtube-pay-1-million-views/",
+  "https://air.io/en/air-data-findings/how-much-does-youtube-really-pay-in-2026-real-rpm-data-from-300-channels"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "text": "1~million|One_million views on YouTube Shorts.",
+   "pause": 0.2
+  },
+  {
+   "id": "h2",
+   "text": "Starting February: *$0.*|zero_dollars.",
+   "pause": 0.45
+  },
+  {
+   "id": "h3",
+   "text": "On TikTok? Up to *$1,000.*|a_thousand.",
+   "pause": 0.3
+  },
+  {
+   "id": "h4",
+   "text": "And number *1?*|one? A whole month's *paycheck.*",
+   "pause": 0.4
+  },
+  {
+   "id": "bump",
+   "text": "Day~6|Day_six of making your For You page more *productive.*",
+   "pause": 0.3
+  },
+  {
+   "id": "s1",
+   "text": "Number 3:|three: Shorts. All the ad money goes into one giant *pot,* and everybody gets a spoon.",
+   "pause": 0.28
+  },
+  {
+   "id": "s2",
+   "text": "Right now, that leaves you $30|thirty to *$100*|a_hundred_dollars per million.",
+   "pause": 0.3
+  },
+  {
+   "id": "s3",
+   "text": "But starting February, YouTube only pays that if you hit *10*|ten million views in 90|ninety days.",
+   "pause": 0.25
+  },
+  {
+   "id": "s4",
+   "text": "Below that? *Nothing.*",
+   "pause": 0.5
+  },
+  {
+   "id": "t1",
+   "text": "Number 2:|two: TikTok. $400|Four_hundred to *$1,000.*|a_thousand_dollars. For the same video.",
+   "pause": 0.3
+  },
+  {
+   "id": "t2",
+   "text": "The catch? It has to run past *one* *minute,* and you need *10,000*|ten_thousand followers.",
+   "pause": 0.4
+  },
+  {
+   "id": "y1",
+   "text": "And number 1?|one? Long *YouTube* *videos.*",
+   "pause": 0.3
+  },
+  {
+   "id": "y2",
+   "text": "$2,000|Two to *$4,000.*|four_thousand_dollars. Because past 8|eight minutes, you can stack several *ads.*",
+   "pause": 0.28
+  },
+  {
+   "id": "y3",
+   "text": "And search still sends you new viewers two *years* later.",
+   "pause": 0.38
+  },
+  {
+   "id": "l1",
+   "text": "That's why the pros do *both.*",
+   "pause": 0.25
+  },
+  {
+   "id": "l2",
+   "text": "Short videos, so people *find* you. Long ones, so somebody *pays* you.",
+   "pause": 0.4
+  },
+  {
+   "id": "c1",
+   "text": "*Save* this chart.",
+   "pause": 0.5
+  },
+  {
+   "id": "c2",
+   "text": "And *follow* me. Tomorrow: the second rule YouTube changes in February. It's even *worse.*",
+   "pause": 0
+  }
+ ]
+}

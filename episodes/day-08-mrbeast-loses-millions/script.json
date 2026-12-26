@@ -1,0 +1,96 @@
+{
+ "title": "Day 8: Why MrBeast loses millions on his videos",
+ "series": "Making your For You page more productive every day",
+ "day": 8,
+ "fps": 30,
+ "problem": "MrBeast",
+ "lang": "en",
+ "voice": {
+  "file": "voice_cache/raw.mp3",
+  "tempo": 1.0,
+  "tail": 1.1,
+  "ziel": 66
+ },
+ "fact_source": [
+  "https://fortune.com/2025/03/11/youtube-biggest-star-mrbeast-makes-more-money-chocolate-videos/",
+  "https://www.bloomberg.com/news/articles/2025-03-10/mrbeast-makes-more-money-from-feastables-chocolate-than-youtube",
+  "https://www.tubefilter.com/2025/03/11/mrbeast-beast-industries-investor-pitch-deck-feastables/"
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "text": "MrBeast *lost* *$80~million*|eighty_million_dollars on his own videos.",
+   "pause": 0.25
+  },
+  {
+   "id": "h2",
+   "text": "In *one* year. And they still made him *rich.*",
+   "pause": 0.4
+  },
+  {
+   "id": "bump",
+   "text": "Day~8|Day_eight of making your For You page more *productive.*",
+   "pause": 0.3
+  },
+  {
+   "id": "a1",
+   "text": "His videos plus his Amazon show made almost *$250~million*|two_hundred_fifty_million in 2024.|twenty_twenty_four.",
+   "pause": 0.28
+  },
+  {
+   "id": "a2",
+   "text": "Huge, right? But a *single* video costs $3|three to $4~million.|four_million.",
+   "pause": 0.3
+  },
+  {
+   "id": "a3",
+   "text": "Bottom line: *$80~million*|eighty_million in the *red.*",
+   "pause": 0.5
+  },
+  {
+   "id": "b1",
+   "text": "Now look at his *chocolate.*",
+   "pause": 0.4
+  },
+  {
+   "id": "b2",
+   "text": "Same year, also about $250~million|two_hundred_fifty_million in sales. But here, over *$20~million*|twenty_million was *profit.*",
+   "pause": 0.35
+  },
+  {
+   "id": "b3",
+   "text": "So a *candy* *bar* beats the biggest channel on all of *YouTube.*",
+   "pause": 0.45
+  },
+  {
+   "id": "c1",
+   "text": "And that's no accident. His CEO calls the videos an investment in *marketing.*",
+   "pause": 0.3
+  },
+  {
+   "id": "c2",
+   "text": "So you're not watching a video. You're watching an *ad.* Voluntarily.",
+   "pause": 0.35
+  },
+  {
+   "id": "c3",
+   "text": "And then that bar is waiting for you at the *supermarket.*",
+   "pause": 0.4
+  },
+  {
+   "id": "l1",
+   "text": "Remember that for your channel: views are just the *bait.* The *money* is in what you build behind them.",
+   "pause": 0.4
+  },
+  {
+   "id": "q1",
+   "text": "So what would you rather own: the *channel* or the *chocolate?*",
+   "pause": 0.45
+  },
+  {
+   "id": "c4",
+   "text": "*Follow* me. Tomorrow: two creators, same phone. One makes *$0,*|zero, the other *$10,000.*|ten_thousand.",
+   "pause": 0
+  }
+ ]
+}

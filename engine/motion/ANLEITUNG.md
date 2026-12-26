@@ -21,9 +21,13 @@ Danach `post.txt`, Eintrag in `serie.md`.
 - Titel y ≈ 390–440, Hauptbild y 330–1240, Untertitel y ≈ 1392, darunter nichts Wichtiges. Rechts ab x 960 liegen die TikTok-Knöpfe.
 - Keine echten Marken. Höchstens 4 Schritte, jeder in 5 Wörtern lesbar.
 
-## Look „Netz" (deutsche Serie ab Tag 6: Creator-Geld)
-Schwarze Bühne mit roten Leiterbahnen, Neon-Karten, Anzug-Figur, weiße Silhouetten. Alles in `netz.cjs`, Muster: `episodes/day-10-einmal-bauen/scenes.cjs`.
+## Look „Netz" (Serie ab Tag 6: Creator-Geld, deutsch und englisch)
+Schwarze Bühne mit roten Leiterbahnen, Neon-Karten, Anzug-Figur, weiße Silhouetten. Alles in `netz.cjs`, Muster: `episodes/day-10-einmal-bauen/scenes.cjs` (deutsch), `episodes/day-10-build-it-once/scenes.cjs` (englisch).
 - `script.json`: `"lang": "de"`, `"fps": 30`, `voice.ziel` = gewünschte Länge in Sekunden (streckt Pausen, dann höchstens 6 % langsamer). Zahlen als `50.000~$|fünfzigtausend_Dollar`.
+- **Sprache**: `"lang": "en"` stellt alles Feste um (Kopfzeile, Tafel, Folgen-Karte, Kalender, Münzen mit `$`, Zahlen als `1,234.5`, `$1,000`). Neue feste Texte im Baukasten immer als `L2('deutsch', 'english')`.
+  Wortzeiten laufen für Deutsch und Englisch über die genaue Ausrichtung (`motion_voice.py` lädt das passende Modell selbst). Englische Zahlen im gesprochenen Teil ausschreiben: `$250~million|two_hundred_fifty_million`.
+- **Kein leeres Bild nach dem Schnitt**: Der erste Inhalt einer Szene (Überschrift, erste Karte) startet etwa 0,2 s **vor** dem Zeilenanfang (`pop(t, a('id') - .2)`), sonst ist das Bild nach dem Wisch-Schnitt 0,2 s leer.
+- Übersetzen heißt: Texte **und** Wortanker (`w('zeile', 'Wort')`) tauschen. Achtung bei großen Zahlen: Das englische Tausender-Komma und das `$` ragen weiter nach unten und oben als der deutsche Punkt, also 10–20 px mehr Luft zur Nachbarzeile lassen.
 - `scenes.cjs` gibt zusätzlich zurück: `kulisse: netz` (Leiterbahnen) oder `raster`, `kopf` (Kopfzeile „TAG n"), `bg` und `capCol` als Farbverlauf (`grade`).
 - Feste Bausteine: `tafel` (TAG n, Müll-Feed wird Mehrwert-Feed), `merk` (Liste zum Speichern), `knopf` (weißer Knopf mit Symbol), `folgen` (Folgen-Karte), `titelbild` (Cover).
 - Figuren: `boss` (Anzug, Sonnenbrille; `mund`, `talk`, `schweiss`, `hold`) und `mensch` (Silhouette; `sitzt`, `col`). `pose` darf auch `{ l: [x, y], r: [x, y] }` sein (freie Handpunkte).
