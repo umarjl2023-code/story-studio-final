@@ -15,9 +15,9 @@ Nur Aussagen mit Daten dahinter. Ältere Einträge zusammenfassen statt endlos a
 
 ## Laufende Tests (immer nur 1–2 Dinge gleichzeitig ändern)
 - **Neue Richtung ab Tag 6 (26.12.2026): Creator-Geld statt Spartipps**, Deutsch, Männerstimme, Look und Themen wie die 7 Vorbild-Videos. Vergleich gegen Day 1–5: Aufrufe, % angesehen, Follower, Saves.
-- **Englische Fassung von Tag 6–10 (26.12.2026)**: gleiche Sprache wie Day 1–5, also ein sauberer Vergleich: Geändert haben sich nur Thema, Look und Stimme. Deutsche Fassung nicht auf demselben Konto posten.
+- **Englische Fassung von Tag 6–10 (26.12.2026)**: gleiche Sprache wie Day 1–5, also ein sauberer Vergleich: Geändert haben sich nur Thema, Look und Stimme (jetzt „Sarah", vom Nutzer ausgewählt; Day 1–5 war „Jessica"). Deutsche Fassung nicht auf demselben Konto posten.
 - **Tag 6–10: Welches Format zieht am stärksten?** Tag 6 Rangliste mit verdecktem Platz 1, Tag 7 Regeländerung mit Frist, Tag 8 Widerspruch (Verlust macht reich), Tag 9 Gegenüberstellung, Tag 10 Geschichte mit Wendung.
-  Aufrufe: Speichern (6, 10), Weiterschicken (7), A/B-Kommentar (8), Nummer schreiben (9). Alles andere bleibt gleich (Stimme, Look, 66 s, 19:00).
+  Aufrufe: Speichern (6, 10), Weiterschicken (7), A/B-Kommentar (8), Nummer schreiben (9). Alles andere bleibt gleich (Stimme, Look, 66–70 s, 19:00).
 - Abgeschlossen ohne Zahlen: **Serie „One money problem a day", Day 1–5: Welcher Aufruf bringt die meisten Follower pro 1.000 Aufrufe?**
   Day 1 „Save this", Day 2 „Screenshot this", Day 3 „Comment how many you found", Day 4 + 5 „Send this to …". Look, Stimme, Länge und Uhrzeit bleiben gleich.
   Nach 5–7 Tagen je Video notieren: Aufrufe, % angesehen, neue Follower, Saves, Shares, Kommentare. Danach den besten Aufruf behalten.

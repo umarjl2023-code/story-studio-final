@@ -9,11 +9,11 @@
 ## Serien
 | Serie | Teil | Ordner | Abstimmung | Ergebnis | gepostet |
 |---|---|---|---|---|---|
-| One money problem a day (EN) | Day 1 – Broke before payday | `day-01-broke-before-payday` | – (Aufruf: Save) | – | geplant 26.12.2026, 19:00 |
-| One money problem a day (EN) | Day 2 – Money that expires | `day-02-money-that-expires` | – (Aufruf: Screenshot) | – | geplant 27.12.2026, 19:00 |
-| One money problem a day (EN) | Day 3 – The $9.99 trap | `day-03-the-999-trap` | – (Aufruf: Comment) | – | geplant 28.12.2026, 19:00 |
-| One money problem a day (EN) | Day 4 – How stores trick you | `day-04-how-stores-trick-you` | – (Aufruf: Send) | – | geplant 29.12.2026, 19:00 |
-| One money problem a day (EN) | Day 5 – How to say no | `day-05-how-to-say-no` | – (Aufruf: Send) | – | geplant 30.12.2026, 19:00 |
+| One money problem a day (EN) | Day 1 – Broke before payday | `day-01-broke-before-payday` | – (Aufruf: Save) | – | gepostet zwischen 24. und 26.12.2026 (genaues Datum offen), laut Nutzer nicht viral |
+| One money problem a day (EN) | Day 2 – Money that expires | `day-02-money-that-expires` | – (Aufruf: Screenshot) | – | gepostet zwischen 24. und 26.12.2026 (genaues Datum offen), laut Nutzer nicht viral |
+| One money problem a day (EN) | Day 3 – The $9.99 trap | `day-03-the-999-trap` | – (Aufruf: Comment) | – | gepostet zwischen 24. und 26.12.2026 (genaues Datum offen), laut Nutzer nicht viral |
+| One money problem a day (EN) | Day 4 – How stores trick you | `day-04-how-stores-trick-you` | – (Aufruf: Send) | – | gepostet zwischen 24. und 26.12.2026 (genaues Datum offen), laut Nutzer nicht viral |
+| One money problem a day (EN) | Day 5 – How to say no | `day-05-how-to-say-no` | – (Aufruf: Send) | – | gepostet zwischen 24. und 26.12.2026 (genaues Datum offen), laut Nutzer nicht viral |
 | Tag n: Ich mache deine For You Page produktiver (DE) | Tag 6 – 1 Million Aufrufe: wer zahlt am meisten? | `day-06-eine-million-aufrufe` | – (Aufruf: Speichern) | – | deutsche Fassung, nur für ein eigenes deutsches Konto |
 | Tag n: Ich mache deine For You Page produktiver (DE) | Tag 7 – YouTube wird doppelt so schwer | `day-07-youtube-doppelt-so-schwer` | – (Aufruf: Weiterschicken) | – | deutsche Fassung, nur für ein eigenes deutsches Konto |
 | Tag n: Ich mache deine For You Page produktiver (DE) | Tag 8 – MrBeast verliert Millionen | `day-08-mrbeast-verliert-millionen` | A Kanal / B Schokolade | – | deutsche Fassung, nur für ein eigenes deutsches Konto |
@@ -51,13 +51,14 @@
 (Je Serie festhalten, welche Rolle welche Stimme hat, damit sie in jedem Teil gleich klingt.)
 - **Ich mache deine For You Page jeden Tag produktiver** (ab Tag 6): Erzähler = Männerstimme von ElevenLabs. Vorschlag „Ben" (`aTTiK3YzK3dXETpuDE2h`, über vidIQ, Skript am Stück aus `voice_cache/text.txt`,
   14 vidIQ-Credits je Video). Alternative „Mark" (`xj61lbryotizgwAuHImw`, direkt bei ElevenLabs, rund 990 Credits je Video). **Freigabe der Kosten durch den Nutzer steht noch aus (Stand 26.12.2026)**: vorher nichts ausgeben.
-  `vorschau.mp4` in den Ordnern Tag 6–10 hat nur eine Platzhalter-Stimme: nicht posten, nach dem Rendern von `final.mp4` löschen.
+  `vorschau.mp4` in den deutschen Ordnern Tag 6–10 hat nur eine Platzhalter-Stimme: nicht posten, nach dem Rendern von `final.mp4` löschen (bei den englischen Folgen schon erledigt).
   Nach der Freigabe je Folge: Aufnahme als `voice_cache/raw.mp3` speichern → `tools/motion_voice.py` → `motion.cjs … cues` → `motion_sound.py` → `motion.cjs … cover` → `motion.cjs … video` (30 Bilder/s).
-- **Englische Fassung (Day 6–10)**: Stimme noch offen (Stand 26.12.2026). „Liam" (`TX3LPaxmHKxFdv7VOQHJ`) hat der Nutzer **abgelehnt**, er will die Stimme aus seinen Beispielvideos.
-  Das ist sehr wahrscheinlich ElevenLabs „Sarah" (`EXAVITQu4vr4xnSDxMaL`, Frau, ruhig, seriös, amerikanisch) in normalem Tempo: im Stimmvergleich mit 1.873 Hörproben mit drei Modellen jedes Mal Platz 1.
-  Nur das Beispiel „Money follows systems" spricht jemand anderes, am ehesten „Victoria" (`qSeXEcewz7tA0Q0qk9fH`, nur mit ElevenLabs-Abo).
-  Hörproben verschickt: 1 Sarah, 2 Brian (`nPczCjzI2devNBz1zQrb`), 3 Adam (`pNInz6obpgDQGcFmaJgB`), 4 Eric (`cjVigY5qzO86Huf0OWal`), 5 Victoria.
-  **Erst wenn der Nutzer eine Nummer nennt und die Kosten freigibt, vertonen** (vorher kein Video, keine Credits): 1–4 über vidIQ, Skript am Stück aus `voice_cache/text.txt`,
-  14 vidIQ-Credits je Video, 70 für alle fünf. Ablauf danach wie oben.
+- **Englische Fassung (Day 6–10)**: Erzählerin = ElevenLabs „Sarah" (`EXAVITQu4vr4xnSDxMaL`, Frau, ruhig, seriös, amerikanisch) über vidIQ, Skript am Stück aus `voice_cache/text.txt`.
+  Vom Nutzer am 26.12.2026 nach Hörproben ausgewählt und freigegeben, 14 vidIQ-Credits je Video, 70 für alle fünf (ausgegeben). „Liam" hat er abgelehnt. Fertig als `final.mp4` (66–70 s).
+  Guthaben danach: 30 Credits, nächste Aufladung am 24.01.2027. Jede weitere Aufnahme braucht eine neue Freigabe.
+  **Die Originalstimme der Beispielvideos ist noch nicht gefunden.** Sarah ist es wohl nicht: Ihre echte Aufnahme liegt höher (rund 209 statt 165 Hz) und ist im Stimmvergleich nur mäßig ähnlich
+  (0,45–0,49; die Beispiele untereinander 0,9). Etwas näher liegen nach rund 2.250 Hörproben „Wren" (`bw7U2BkuPkNT7YOsif4t`) und „Maisie" (`QtY3JBOUKEB5xzrRfOKc`), beide aus der ElevenLabs-Bibliothek und beide nicht sicher.
+  Weitere Hörproben, falls er wechseln will: Brian (`nPczCjzI2devNBz1zQrb`), Adam (`pNInz6obpgDQGcFmaJgB`), Eric (`cjVigY5qzO86Huf0OWal`).
+  Ablauf je Folge wie oben (Aufnahme als `voice_cache/raw.mp3`; zum Laden muss `assets.vidiq.com` im Netzwerkzugriff erlaubt sein, ist es seit 26.12.2026).
 - **One money problem a day**: Erzählerin = ElevenLabs „Jessica" (`cgSgspJ2msm6clMCkdW9`, Modell `eleven_v4`), Zwischenrufe = ElevenLabs „Liam" (`TX3LPaxmHKxFdv7VOQHJ`).
   Tempo 1.05. Aufnahmen liegen in `episodes/<folge>/voice_cache/`. Gratisplan: „elevenlabs.io" muss im Titel stehen, nicht zum Geldverdienen.
